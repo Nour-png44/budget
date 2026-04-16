@@ -1,0 +1,88 @@
+
+┌────────────────────────────────────────────────────────────────┐
+│  ÉTAPE 1  —  CHARGEMENT ET SPLIT TEMPOREL                      │
+└────────────────────────────────────────────────────────────────┘
+  ·  Données chargées  :  504 lignes  |  5 groupes  |  23 features
+  ·  Période couverte  :  2023-01-02  →  2024-12-09
+
+  ┌────────────────────────────────────────────────────────────┐
+  │  SPLIT TEMPOREL                                            │
+  ├────────────────────────────────────────────────────────────┤
+  │  Train  :  2023-01-02  →  2024-09-16   ( 447 lignes)  │
+  │  Test   :  2024-09-23   →  2024-12-09   (  57 lignes)  │
+  └────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────┐
+│  ÉTAPE 2  —  ENTRAÎNEMENT RANDOM FOREST  (3 horizons)          │
+└────────────────────────────────────────────────────────────────┘
+
+  ┌────────────────────────────────────────────────────────────┐
+  │  Horizon : 7j  —  'target_conso_7j'                                │
+  ├────────────────────────────────────────────────────────────┤
+  │                         MAE            RMSE      MAPE
+  ├────────────────────────────────────────────────────────────┤
+  │  Train       MAE=  225.69 cr   RMSE=  349.94 cr   MAPE=  43.1%
+  │  Test        MAE=  216.98 cr   RMSE=  284.15 cr   MAPE=  54.7%
+  └────────────────────────────────────────────────────────────┘
+
+  Top 5 features les plus influentes (horizon 7j) :
+    1.  [SAISON  ]  saison_multiplicateur                       0.0961  ███████
+    2.  [CAMPAGNE]  campagne_contacts_moy_21j                   0.0924  ███████
+    3.  [BUDGET  ]  budget_quota_verrouillee                    0.0770  ██████
+    4.  [CAMPAGNE]  campagne_cout_moyen_21j                     0.0715  █████
+    5.  [TENDANCE]  tendance_volatilite                         0.0683  █████
+  ✓  model_rf_7j.pkl  →  modèle sauvegardé
+
+  ┌────────────────────────────────────────────────────────────┐
+  │  Horizon : 14j  —  'target_conso_14j'                              │
+  ├────────────────────────────────────────────────────────────┤
+  │                         MAE            RMSE      MAPE
+  ├────────────────────────────────────────────────────────────┤
+  │  Train       MAE=  353.59 cr   RMSE=  570.19 cr   MAPE=  52.0%
+  │  Test        MAE=  329.99 cr   RMSE=  471.87 cr   MAPE=  69.1%
+  └────────────────────────────────────────────────────────────┘
+
+  Top 5 features les plus influentes (horizon 14j) :
+    1.  [BUDGET  ]  budget_quota_verrouillee                    0.1186  █████████
+    2.  [CAMPAGNE]  campagne_contacts_moy_21j                   0.0925  ███████
+    3.  [SAISON  ]  saison_multiplicateur                       0.0842  ██████
+    4.  [CAMPAGNE]  campagne_cout_moyen_21j                     0.0699  █████
+    5.  [BUDGET  ]  budget_quota_libre                          0.0653  █████
+  ✓  model_rf_14j.pkl  →  modèle sauvegardé
+
+  ┌────────────────────────────────────────────────────────────┐
+  │  Horizon : 21j  —  'target_conso_21j'                              │
+  ├────────────────────────────────────────────────────────────┤
+  │                         MAE            RMSE      MAPE
+  ├────────────────────────────────────────────────────────────┤
+  │  Train       MAE=  457.97 cr   RMSE=  744.66 cr   MAPE=  50.7%
+  │  Test        MAE=  474.70 cr   RMSE=  642.57 cr   MAPE=  63.0%
+  └────────────────────────────────────────────────────────────┘
+
+  Top 5 features les plus influentes (horizon 21j) :
+    1.  [BUDGET  ]  budget_quota_verrouillee                    0.1356  ██████████
+    2.  [CAMPAGNE]  campagne_contacts_moy_21j                   0.0925  ███████
+    3.  [BUDGET  ]  budget_quota_libre                          0.0871  ██████
+    4.  [BUDGET  ]  budget_quota_total                          0.0826  ██████
+    5.  [CAMPAGNE]  campagne_cout_moyen_21j                     0.0645  █████
+  ✓  model_rf_21j.pkl  →  modèle sauvegardé
+
+┌────────────────────────────────────────────────────────────────┐
+│  ÉTAPE 3  —  RÉSUMÉ DES PERFORMANCES                           │
+└────────────────────────────────────────────────────────────────┘
+
+  Les métriques du jeu de TEST mesurent la qualité réelle du modèle
+  sur des données qu'il n'a jamais vues pendant l'entraînement.
+
+  ┌──────────┬──────────────────────┬──────────────────────┐
+  │ Horizon  │   Train              │   Test               │
+  │          │   MAE      MAPE      │   MAE      MAPE      │
+  ├──────────┼──────────────────────┼──────────────────────┤
+  │  7j      │   225.69 cr    43.1%  │   216.98 cr    54.7%  │
+  │  14j     │   353.59 cr    52.0%  │   329.99 cr    69.1%  │
+  │  21j     │   457.97 cr    50.7%  │   474.70 cr    63.0%  │
+  └──────────┴──────────────────────┴──────────────────────┘
+
+  Lecture : MAE = erreur moyenne en crédits
+            MAPE = erreur relative en % (plus c'est bas, mieux c'est)
+  ✓  training_results.json  →  métriques et importances sauvegardées

@@ -1,0 +1,54 @@
+
+┌────────────────────────────────────────────────────────────────┐
+│  CHARGEMENT DES MODÈLES ET DES DONNÉES                         │
+└────────────────────────────────────────────────────────────────┘
+  ·  Jeu de test : 2024-09-23  →  2024-12-09  (57 lignes)
+  ✓  Horizon 7j  →  MAE=216.98 cr  RMSE=284.15 cr  MAPE=54.7%
+  ✓  Horizon 14j  →  MAE=329.99 cr  RMSE=471.87 cr  MAPE=69.1%
+  ✓  Horizon 21j  →  MAE=474.70 cr  RMSE=642.57 cr  MAPE=63.0%
+
+┌────────────────────────────────────────────────────────────────┐
+│  GRAPHE 1  —  PRÉDICTION VS RÉEL                               │
+└────────────────────────────────────────────────────────────────┘
+  ·  Ce graphe montre si le modèle suit correctement l'évolution réelle.
+  ·  La zone rouge représente l'écart entre prédit et réel.
+  ✓  plot_prediction_vs_reel.png  →  graphe sauvegardé
+
+┌────────────────────────────────────────────────────────────────┐
+│  GRAPHE 2  —  IMPORTANCE DES FEATURES                          │
+└────────────────────────────────────────────────────────────────┘
+  ·  Ce graphe révèle quelles variables influencent le plus les prédictions.
+  ·  Les features les plus importantes guident les futures améliorations du modèle.
+  ✓  plot_importance_features.png  →  graphe sauvegardé
+
+┌────────────────────────────────────────────────────────────────┐
+│  GRAPHE 3  —  ANALYSE DES RÉSIDUS                              │
+└────────────────────────────────────────────────────────────────┘
+  ·  Les résidus = réel - prédit.
+  ·  Un bon modèle a des résidus centrés sur 0, sans pattern visible.
+  ✓  plot_residus.png  →  graphe sauvegardé
+
+┌────────────────────────────────────────────────────────────────┐
+│  GRAPHE 4  —  COMPARAISON TRAIN VS TEST                        │
+└────────────────────────────────────────────────────────────────┘
+  ·  Ce graphe détecte le surapprentissage (overfitting).
+  ·  Si MAE test >> MAE train, le modèle a appris par cœur sans généraliser.
+  ✓  plot_mae_train_vs_test.png  →  graphe sauvegardé
+
+┌────────────────────────────────────────────────────────────────┐
+│  RAPPORT FINAL D'ÉVALUATION                                    │
+└────────────────────────────────────────────────────────────────┘
+
+  ┌──────────┬──────────────┬──────────────┬──────────────┐
+  │ Horizon  │   MAE (cr)   │   RMSE (cr)  │     MAPE     │
+  ├──────────┼──────────────┼──────────────┼──────────────┤
+  │  7j      │      216.98  │      284.15  │       54.7%  │
+  │  14j     │      329.99  │      471.87  │       69.1%  │
+  │  21j     │      474.70  │      642.57  │       63.0%  │
+  └──────────┴──────────────┴──────────────┴──────────────┘
+
+  Graphes générés :
+    →  plot_prediction_vs_reel.png
+    →  plot_importance_features.png
+    →  plot_residus.png
+    →  plot_mae_train_vs_test.png

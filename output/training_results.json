@@ -1,0 +1,74 @@
+{
+  "7j": {
+    "metriques_train": {
+      "mae": 225.6871,
+      "rmse": 349.9436,
+      "mape": 43.07
+    },
+    "metriques_test": {
+      "mae": 216.98,
+      "rmse": 284.1507,
+      "mape": 54.66
+    },
+    "top10_features": {
+      "saison_multiplicateur": 0.09610416081891673,
+      "campagne_contacts_moy_21j": 0.09242851354983338,
+      "budget_quota_verrouillee": 0.07696619240056399,
+      "campagne_cout_moyen_21j": 0.0714680020491999,
+      "tendance_volatilite": 0.06827289399363184,
+      "saison_conso_historique_semaine": 0.0626068451203864,
+      "conso_moyenne_8sem": 0.06139908055929245,
+      "conso_semaine_3": 0.05505394324108664,
+      "conso_semaine_1": 0.054225429879297696,
+      "conso_semaine_2": 0.045761990595498715
+    }
+  },
+  "14j": {
+    "metriques_train": {
+      "mae": 353.5942,
+      "rmse": 570.1878,
+      "mape": 52.03
+    },
+    "metriques_test": {
+      "mae": 329.9942,
+      "rmse": 471.867,
+      "mape": 69.13
+    },
+    "top10_features": {
+      "budget_quota_verrouillee": 0.1186106901343609,
+      "campagne_contacts_moy_21j": 0.09253421059029793,
+      "saison_multiplicateur": 0.08420950691001286,
+      "campagne_cout_moyen_21j": 0.06993745937819563,
+      "budget_quota_libre": 0.06528672368767817,
+      "conso_moyenne_8sem": 0.0651874221810498,
+      "budget_quota_total": 0.06417993382419813,
+      "saison_conso_historique_semaine": 0.055728087016489444,
+      "tendance_volatilite": 0.05545268172712417,
+      "conso_moyenne_4sem": 0.046582769648862155
+    }
+  },
+  "21j": {
+    "metriques_train": {
+      "mae": 457.9681,
+      "rmse": 744.6621,
+      "mape": 50.69
+    },
+    "metriques_test": {
+      "mae": 474.6963,
+      "rmse": 642.575,
+      "mape": 63.0
+    },
+    "top10_features": {
+      "budget_quota_verrouillee": 0.13556790521494197,
+      "campagne_contacts_moy_21j": 0.09248517579458156,
+      "budget_quota_libre": 0.08706792390470246,
+      "budget_quota_total": 0.0825660970980556,
+      "campagne_cout_moyen_21j": 0.06450897355810815,
+      "conso_moyenne_8sem": 0.06198780364674848,
+      "saison_multiplicateur": 0.05795265596710022,
+      "tendance_volatilite": 0.0572264887452643,
+      "conso_moyenne_4sem": 0.046853402310315526,
+      "budget_ratio_libre": 0.043269235680117514
+    }
+  }
+}

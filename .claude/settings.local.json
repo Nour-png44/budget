@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import PyPDF2; r=PyPDF2.PdfReader\\(r'C:\\\\Users\\\\nour2\\\\Downloads\\\\guideutilisateurEasyBulk.pdf'\\); print\\(len\\(r.pages\\)\\)\")",
+      "Bash(python -c \"from pypdf import PdfReader; r=PdfReader\\(r'C:\\\\Users\\\\nour2\\\\Downloads\\\\guideutilisateurEasyBulk.pdf'\\); print\\(len\\(r.pages\\)\\)\")",
+      "Bash(pip install:*)",
+      "Bash(python -c \"from pypdf import PdfReader; r=PdfReader\\(r'C:\\\\Users\\\\nour2\\\\Downloads\\\\userGuideEBS0226 \\(1\\).pdf'\\); print\\('Pages:', len\\(r.pages\\)\\)\")",
+      "Bash(python)"
+    ]
+  }
+}

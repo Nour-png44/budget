@@ -1,0 +1,2718 @@
+[
+  {
+    "id": 1,
+    "groupe_id": 1,
+    "modificationDate": "2023-04-01",
+    "amount": 2000,
+    "status_id": 1
+  },
+  {
+    "id": 2,
+    "groupe_id": 1,
+    "modificationDate": "2023-07-10",
+    "amount": 2000,
+    "status_id": 1
+  },
+  {
+    "id": 3,
+    "groupe_id": 1,
+    "modificationDate": "2023-10-03",
+    "amount": 2000,
+    "status_id": 1
+  },
+  {
+    "id": 4,
+    "groupe_id": 1,
+    "modificationDate": "2024-01-08",
+    "amount": 2000,
+    "status_id": 1
+  },
+  {
+    "id": 5,
+    "groupe_id": 1,
+    "modificationDate": "2024-04-01",
+    "amount": 1500,
+    "status_id": 1
+  },
+  {
+    "id": 6,
+    "groupe_id": 1,
+    "modificationDate": "2024-07-10",
+    "amount": 2000,
+    "status_id": 1
+  },
+  {
+    "id": 7,
+    "groupe_id": 1,
+    "modificationDate": "2024-10-01",
+    "amount": 1500,
+    "status_id": 1
+  },
+  {
+    "id": 8,
+    "groupe_id": 2,
+    "modificationDate": "2023-04-01",
+    "amount": 600,
+    "status_id": 1
+  },
+  {
+    "id": 9,
+    "groupe_id": 2,
+    "modificationDate": "2023-07-10",
+    "amount": 600,
+    "status_id": 1
+  },
+  {
+    "id": 10,
+    "groupe_id": 2,
+    "modificationDate": "2023-10-03",
+    "amount": 600,
+    "status_id": 1
+  },
+  {
+    "id": 11,
+    "groupe_id": 2,
+    "modificationDate": "2024-01-08",
+    "amount": 500,
+    "status_id": 1
+  },
+  {
+    "id": 12,
+    "groupe_id": 2,
+    "modificationDate": "2024-04-01",
+    "amount": 400,
+    "status_id": 1
+  },
+  {
+    "id": 13,
+    "groupe_id": 2,
+    "modificationDate": "2024-07-10",
+    "amount": 400,
+    "status_id": 1
+  },
+  {
+    "id": 14,
+    "groupe_id": 3,
+    "modificationDate": "2023-04-01",
+    "amount": 250,
+    "status_id": 1
+  },
+  {
+    "id": 15,
+    "groupe_id": 3,
+    "modificationDate": "2023-07-10",
+    "amount": 250,
+    "status_id": 1
+  },
+  {
+    "id": 16,
+    "groupe_id": 3,
+    "modificationDate": "2023-10-03",
+    "amount": 250,
+    "status_id": 1
+  },
+  {
+    "id": 17,
+    "groupe_id": 3,
+    "modificationDate": "2024-01-08",
+    "amount": 200,
+    "status_id": 1
+  },
+  {
+    "id": 18,
+    "groupe_id": 3,
+    "modificationDate": "2024-04-01",
+    "amount": 150,
+    "status_id": 1
+  },
+  {
+    "id": 19,
+    "groupe_id": 4,
+    "modificationDate": "2023-04-01",
+    "amount": 1500,
+    "status_id": 1
+  },
+  {
+    "id": 20,
+    "groupe_id": 4,
+    "modificationDate": "2023-07-10",
+    "amount": 1500,
+    "status_id": 1
+  },
+  {
+    "id": 21,
+    "groupe_id": 4,
+    "modificationDate": "2023-10-03",
+    "amount": 1500,
+    "status_id": 1
+  },
+  {
+    "id": 22,
+    "groupe_id": 4,
+    "modificationDate": "2024-01-08",
+    "amount": 1500,
+    "status_id": 1
+  },
+  {
+    "id": 23,
+    "groupe_id": 4,
+    "modificationDate": "2024-04-01",
+    "amount": 1500,
+    "status_id": 1
+  },
+  {
+    "id": 24,
+    "groupe_id": 4,
+    "modificationDate": "2024-07-10",
+    "amount": 1500,
+    "status_id": 1
+  },
+  {
+    "id": 25,
+    "groupe_id": 4,
+    "modificationDate": "2024-10-01",
+    "amount": 1000,
+    "status_id": 1
+  },
+  {
+    "id": 26,
+    "groupe_id": 5,
+    "modificationDate": "2023-04-01",
+    "amount": 200,
+    "status_id": 1
+  },
+  {
+    "id": 27,
+    "groupe_id": 5,
+    "modificationDate": "2024-01-08",
+    "amount": 200,
+    "status_id": 1
+  },
+  {
+    "id": 28,
+    "groupe_id": 1,
+    "modificationDate": "2023-01-02",
+    "amount": -690,
+    "status_id": 2
+  },
+  {
+    "id": 29,
+    "groupe_id": 4,
+    "modificationDate": "2023-01-02",
+    "amount": -1059,
+    "status_id": 2
+  },
+  {
+    "id": 30,
+    "groupe_id": 1,
+    "modificationDate": "2023-01-09",
+    "amount": -819,
+    "status_id": 2
+  },
+  {
+    "id": 31,
+    "groupe_id": 2,
+    "modificationDate": "2023-01-09",
+    "amount": -174,
+    "status_id": 2
+  },
+  {
+    "id": 32,
+    "groupe_id": 3,
+    "modificationDate": "2023-01-09",
+    "amount": -501,
+    "status_id": 2
+  },
+  {
+    "id": 33,
+    "groupe_id": 5,
+    "modificationDate": "2023-01-09",
+    "amount": -24,
+    "status_id": 2
+  },
+  {
+    "id": 34,
+    "groupe_id": 1,
+    "modificationDate": "2023-01-16",
+    "amount": -390,
+    "status_id": 2
+  },
+  {
+    "id": 35,
+    "groupe_id": 2,
+    "modificationDate": "2023-01-16",
+    "amount": -372,
+    "status_id": 2
+  },
+  {
+    "id": 36,
+    "groupe_id": 3,
+    "modificationDate": "2023-01-16",
+    "amount": -276,
+    "status_id": 2
+  },
+  {
+    "id": 37,
+    "groupe_id": 4,
+    "modificationDate": "2023-01-16",
+    "amount": -1251,
+    "status_id": 2
+  },
+  {
+    "id": 38,
+    "groupe_id": 3,
+    "modificationDate": "2023-01-23",
+    "amount": -246,
+    "status_id": 2
+  },
+  {
+    "id": 39,
+    "groupe_id": 4,
+    "modificationDate": "2023-01-23",
+    "amount": -558,
+    "status_id": 2
+  },
+  {
+    "id": 40,
+    "groupe_id": 5,
+    "modificationDate": "2023-01-23",
+    "amount": -99,
+    "status_id": 2
+  },
+  {
+    "id": 41,
+    "groupe_id": 1,
+    "modificationDate": "2023-01-30",
+    "amount": -417,
+    "status_id": 2
+  },
+  {
+    "id": 42,
+    "groupe_id": 2,
+    "modificationDate": "2023-01-30",
+    "amount": -588,
+    "status_id": 2
+  },
+  {
+    "id": 43,
+    "groupe_id": 3,
+    "modificationDate": "2023-01-30",
+    "amount": -171,
+    "status_id": 2
+  },
+  {
+    "id": 44,
+    "groupe_id": 4,
+    "modificationDate": "2023-01-30",
+    "amount": -255,
+    "status_id": 2
+  },
+  {
+    "id": 45,
+    "groupe_id": 2,
+    "modificationDate": "2023-02-06",
+    "amount": -222,
+    "status_id": 2
+  },
+  {
+    "id": 46,
+    "groupe_id": 3,
+    "modificationDate": "2023-02-06",
+    "amount": -282,
+    "status_id": 2
+  },
+  {
+    "id": 47,
+    "groupe_id": 4,
+    "modificationDate": "2023-02-06",
+    "amount": -654,
+    "status_id": 2
+  },
+  {
+    "id": 48,
+    "groupe_id": 1,
+    "modificationDate": "2023-02-13",
+    "amount": -690,
+    "status_id": 2
+  },
+  {
+    "id": 49,
+    "groupe_id": 2,
+    "modificationDate": "2023-02-13",
+    "amount": -204,
+    "status_id": 2
+  },
+  {
+    "id": 50,
+    "groupe_id": 4,
+    "modificationDate": "2023-02-13",
+    "amount": -1062,
+    "status_id": 2
+  },
+  {
+    "id": 51,
+    "groupe_id": 1,
+    "modificationDate": "2023-02-20",
+    "amount": -609,
+    "status_id": 2
+  },
+  {
+    "id": 52,
+    "groupe_id": 3,
+    "modificationDate": "2023-02-20",
+    "amount": -528,
+    "status_id": 2
+  },
+  {
+    "id": 53,
+    "groupe_id": 4,
+    "modificationDate": "2023-02-20",
+    "amount": -885,
+    "status_id": 2
+  },
+  {
+    "id": 54,
+    "groupe_id": 5,
+    "modificationDate": "2023-02-20",
+    "amount": -21,
+    "status_id": 2
+  },
+  {
+    "id": 55,
+    "groupe_id": 1,
+    "modificationDate": "2023-02-27",
+    "amount": -240,
+    "status_id": 2
+  },
+  {
+    "id": 56,
+    "groupe_id": 2,
+    "modificationDate": "2023-02-27",
+    "amount": -384,
+    "status_id": 2
+  },
+  {
+    "id": 57,
+    "groupe_id": 3,
+    "modificationDate": "2023-02-27",
+    "amount": -114,
+    "status_id": 2
+  },
+  {
+    "id": 58,
+    "groupe_id": 4,
+    "modificationDate": "2023-02-27",
+    "amount": -750,
+    "status_id": 2
+  },
+  {
+    "id": 59,
+    "groupe_id": 5,
+    "modificationDate": "2023-02-27",
+    "amount": -30,
+    "status_id": 2
+  },
+  {
+    "id": 60,
+    "groupe_id": 1,
+    "modificationDate": "2023-03-06",
+    "amount": -648,
+    "status_id": 2
+  },
+  {
+    "id": 61,
+    "groupe_id": 2,
+    "modificationDate": "2023-03-06",
+    "amount": -888,
+    "status_id": 2
+  },
+  {
+    "id": 62,
+    "groupe_id": 3,
+    "modificationDate": "2023-03-06",
+    "amount": -633,
+    "status_id": 2
+  },
+  {
+    "id": 63,
+    "groupe_id": 4,
+    "modificationDate": "2023-03-06",
+    "amount": -357,
+    "status_id": 2
+  },
+  {
+    "id": 64,
+    "groupe_id": 5,
+    "modificationDate": "2023-03-06",
+    "amount": -66,
+    "status_id": 2
+  },
+  {
+    "id": 65,
+    "groupe_id": 1,
+    "modificationDate": "2023-03-13",
+    "amount": -156,
+    "status_id": 2
+  },
+  {
+    "id": 66,
+    "groupe_id": 2,
+    "modificationDate": "2023-03-13",
+    "amount": -159,
+    "status_id": 2
+  },
+  {
+    "id": 67,
+    "groupe_id": 3,
+    "modificationDate": "2023-03-13",
+    "amount": -276,
+    "status_id": 2
+  },
+  {
+    "id": 68,
+    "groupe_id": 4,
+    "modificationDate": "2023-03-13",
+    "amount": -1272,
+    "status_id": 2
+  },
+  {
+    "id": 69,
+    "groupe_id": 1,
+    "modificationDate": "2023-03-20",
+    "amount": -246,
+    "status_id": 2
+  },
+  {
+    "id": 70,
+    "groupe_id": 2,
+    "modificationDate": "2023-03-20",
+    "amount": -195,
+    "status_id": 2
+  },
+  {
+    "id": 71,
+    "groupe_id": 3,
+    "modificationDate": "2023-03-20",
+    "amount": -147,
+    "status_id": 2
+  },
+  {
+    "id": 72,
+    "groupe_id": 4,
+    "modificationDate": "2023-03-20",
+    "amount": -858,
+    "status_id": 2
+  },
+  {
+    "id": 73,
+    "groupe_id": 3,
+    "modificationDate": "2023-03-27",
+    "amount": -426,
+    "status_id": 2
+  },
+  {
+    "id": 74,
+    "groupe_id": 4,
+    "modificationDate": "2023-03-27",
+    "amount": -288,
+    "status_id": 2
+  },
+  {
+    "id": 75,
+    "groupe_id": 2,
+    "modificationDate": "2023-04-03",
+    "amount": -834,
+    "status_id": 2
+  },
+  {
+    "id": 76,
+    "groupe_id": 3,
+    "modificationDate": "2023-04-03",
+    "amount": -360,
+    "status_id": 2
+  },
+  {
+    "id": 77,
+    "groupe_id": 4,
+    "modificationDate": "2023-04-03",
+    "amount": -1197,
+    "status_id": 2
+  },
+  {
+    "id": 78,
+    "groupe_id": 1,
+    "modificationDate": "2023-04-10",
+    "amount": -828,
+    "status_id": 2
+  },
+  {
+    "id": 79,
+    "groupe_id": 2,
+    "modificationDate": "2023-04-10",
+    "amount": -504,
+    "status_id": 2
+  },
+  {
+    "id": 80,
+    "groupe_id": 4,
+    "modificationDate": "2023-04-10",
+    "amount": -576,
+    "status_id": 2
+  },
+  {
+    "id": 81,
+    "groupe_id": 5,
+    "modificationDate": "2023-04-10",
+    "amount": -69,
+    "status_id": 2
+  },
+  {
+    "id": 82,
+    "groupe_id": 1,
+    "modificationDate": "2023-04-17",
+    "amount": -198,
+    "status_id": 2
+  },
+  {
+    "id": 83,
+    "groupe_id": 3,
+    "modificationDate": "2023-04-17",
+    "amount": -114,
+    "status_id": 2
+  },
+  {
+    "id": 84,
+    "groupe_id": 4,
+    "modificationDate": "2023-04-17",
+    "amount": -294,
+    "status_id": 2
+  },
+  {
+    "id": 85,
+    "groupe_id": 1,
+    "modificationDate": "2023-04-24",
+    "amount": -816,
+    "status_id": 2
+  },
+  {
+    "id": 86,
+    "groupe_id": 3,
+    "modificationDate": "2023-04-24",
+    "amount": -534,
+    "status_id": 2
+  },
+  {
+    "id": 87,
+    "groupe_id": 4,
+    "modificationDate": "2023-04-24",
+    "amount": -948,
+    "status_id": 2
+  },
+  {
+    "id": 88,
+    "groupe_id": 2,
+    "modificationDate": "2023-05-01",
+    "amount": -123,
+    "status_id": 2
+  },
+  {
+    "id": 89,
+    "groupe_id": 3,
+    "modificationDate": "2023-05-01",
+    "amount": -423,
+    "status_id": 2
+  },
+  {
+    "id": 90,
+    "groupe_id": 4,
+    "modificationDate": "2023-05-01",
+    "amount": -942,
+    "status_id": 2
+  },
+  {
+    "id": 91,
+    "groupe_id": 1,
+    "modificationDate": "2023-05-08",
+    "amount": -582,
+    "status_id": 2
+  },
+  {
+    "id": 92,
+    "groupe_id": 2,
+    "modificationDate": "2023-05-08",
+    "amount": -150,
+    "status_id": 2
+  },
+  {
+    "id": 93,
+    "groupe_id": 3,
+    "modificationDate": "2023-05-08",
+    "amount": -507,
+    "status_id": 2
+  },
+  {
+    "id": 94,
+    "groupe_id": 4,
+    "modificationDate": "2023-05-08",
+    "amount": -267,
+    "status_id": 2
+  },
+  {
+    "id": 95,
+    "groupe_id": 1,
+    "modificationDate": "2023-05-15",
+    "amount": -210,
+    "status_id": 2
+  },
+  {
+    "id": 96,
+    "groupe_id": 2,
+    "modificationDate": "2023-05-15",
+    "amount": -699,
+    "status_id": 2
+  },
+  {
+    "id": 97,
+    "groupe_id": 3,
+    "modificationDate": "2023-05-15",
+    "amount": -348,
+    "status_id": 2
+  },
+  {
+    "id": 98,
+    "groupe_id": 4,
+    "modificationDate": "2023-05-15",
+    "amount": -975,
+    "status_id": 2
+  },
+  {
+    "id": 99,
+    "groupe_id": 5,
+    "modificationDate": "2023-05-15",
+    "amount": -72,
+    "status_id": 2
+  },
+  {
+    "id": 100,
+    "groupe_id": 1,
+    "modificationDate": "2023-05-22",
+    "amount": -159,
+    "status_id": 2
+  },
+  {
+    "id": 101,
+    "groupe_id": 2,
+    "modificationDate": "2023-05-22",
+    "amount": -159,
+    "status_id": 2
+  },
+  {
+    "id": 102,
+    "groupe_id": 3,
+    "modificationDate": "2023-05-22",
+    "amount": -417,
+    "status_id": 2
+  },
+  {
+    "id": 103,
+    "groupe_id": 5,
+    "modificationDate": "2023-05-22",
+    "amount": -72,
+    "status_id": 2
+  },
+  {
+    "id": 104,
+    "groupe_id": 2,
+    "modificationDate": "2023-05-29",
+    "amount": -1974,
+    "status_id": 2
+  },
+  {
+    "id": 105,
+    "groupe_id": 4,
+    "modificationDate": "2023-05-29",
+    "amount": -3408,
+    "status_id": 2
+  },
+  {
+    "id": 106,
+    "groupe_id": 5,
+    "modificationDate": "2023-05-29",
+    "amount": -276,
+    "status_id": 2
+  },
+  {
+    "id": 107,
+    "groupe_id": 1,
+    "modificationDate": "2023-06-05",
+    "amount": -2865,
+    "status_id": 2
+  },
+  {
+    "id": 108,
+    "groupe_id": 2,
+    "modificationDate": "2023-06-05",
+    "amount": -2541,
+    "status_id": 2
+  },
+  {
+    "id": 109,
+    "groupe_id": 3,
+    "modificationDate": "2023-06-05",
+    "amount": -513,
+    "status_id": 2
+  },
+  {
+    "id": 110,
+    "groupe_id": 4,
+    "modificationDate": "2023-06-05",
+    "amount": -3738,
+    "status_id": 2
+  },
+  {
+    "id": 111,
+    "groupe_id": 1,
+    "modificationDate": "2023-06-12",
+    "amount": -2472,
+    "status_id": 2
+  },
+  {
+    "id": 112,
+    "groupe_id": 2,
+    "modificationDate": "2023-06-12",
+    "amount": -1896,
+    "status_id": 2
+  },
+  {
+    "id": 113,
+    "groupe_id": 3,
+    "modificationDate": "2023-06-12",
+    "amount": -411,
+    "status_id": 2
+  },
+  {
+    "id": 114,
+    "groupe_id": 4,
+    "modificationDate": "2023-06-12",
+    "amount": -3771,
+    "status_id": 2
+  },
+  {
+    "id": 115,
+    "groupe_id": 5,
+    "modificationDate": "2023-06-12",
+    "amount": -267,
+    "status_id": 2
+  },
+  {
+    "id": 116,
+    "groupe_id": 1,
+    "modificationDate": "2023-06-19",
+    "amount": -1416,
+    "status_id": 2
+  },
+  {
+    "id": 117,
+    "groupe_id": 2,
+    "modificationDate": "2023-06-19",
+    "amount": -1851,
+    "status_id": 2
+  },
+  {
+    "id": 118,
+    "groupe_id": 3,
+    "modificationDate": "2023-06-19",
+    "amount": -1170,
+    "status_id": 2
+  },
+  {
+    "id": 119,
+    "groupe_id": 4,
+    "modificationDate": "2023-06-19",
+    "amount": -2499,
+    "status_id": 2
+  },
+  {
+    "id": 120,
+    "groupe_id": 1,
+    "modificationDate": "2023-06-26",
+    "amount": -1470,
+    "status_id": 2
+  },
+  {
+    "id": 121,
+    "groupe_id": 2,
+    "modificationDate": "2023-06-26",
+    "amount": -1071,
+    "status_id": 2
+  },
+  {
+    "id": 122,
+    "groupe_id": 3,
+    "modificationDate": "2023-06-26",
+    "amount": -1941,
+    "status_id": 2
+  },
+  {
+    "id": 123,
+    "groupe_id": 4,
+    "modificationDate": "2023-06-26",
+    "amount": -4902,
+    "status_id": 2
+  },
+  {
+    "id": 124,
+    "groupe_id": 4,
+    "modificationDate": "2023-07-03",
+    "amount": -597,
+    "status_id": 2
+  },
+  {
+    "id": 125,
+    "groupe_id": 1,
+    "modificationDate": "2023-07-10",
+    "amount": -606,
+    "status_id": 2
+  },
+  {
+    "id": 126,
+    "groupe_id": 3,
+    "modificationDate": "2023-07-10",
+    "amount": -138,
+    "status_id": 2
+  },
+  {
+    "id": 127,
+    "groupe_id": 4,
+    "modificationDate": "2023-07-10",
+    "amount": -795,
+    "status_id": 2
+  },
+  {
+    "id": 128,
+    "groupe_id": 5,
+    "modificationDate": "2023-07-10",
+    "amount": -27,
+    "status_id": 2
+  },
+  {
+    "id": 129,
+    "groupe_id": 3,
+    "modificationDate": "2023-07-17",
+    "amount": -426,
+    "status_id": 2
+  },
+  {
+    "id": 130,
+    "groupe_id": 4,
+    "modificationDate": "2023-07-17",
+    "amount": -978,
+    "status_id": 2
+  },
+  {
+    "id": 131,
+    "groupe_id": 2,
+    "modificationDate": "2023-07-24",
+    "amount": -465,
+    "status_id": 2
+  },
+  {
+    "id": 132,
+    "groupe_id": 4,
+    "modificationDate": "2023-07-24",
+    "amount": -1347,
+    "status_id": 2
+  },
+  {
+    "id": 133,
+    "groupe_id": 1,
+    "modificationDate": "2023-07-31",
+    "amount": -207,
+    "status_id": 2
+  },
+  {
+    "id": 134,
+    "groupe_id": 2,
+    "modificationDate": "2023-07-31",
+    "amount": -177,
+    "status_id": 2
+  },
+  {
+    "id": 135,
+    "groupe_id": 3,
+    "modificationDate": "2023-07-31",
+    "amount": -582,
+    "status_id": 2
+  },
+  {
+    "id": 136,
+    "groupe_id": 4,
+    "modificationDate": "2023-07-31",
+    "amount": -246,
+    "status_id": 2
+  },
+  {
+    "id": 137,
+    "groupe_id": 1,
+    "modificationDate": "2023-08-07",
+    "amount": -165,
+    "status_id": 2
+  },
+  {
+    "id": 138,
+    "groupe_id": 2,
+    "modificationDate": "2023-08-07",
+    "amount": -327,
+    "status_id": 2
+  },
+  {
+    "id": 139,
+    "groupe_id": 3,
+    "modificationDate": "2023-08-07",
+    "amount": -447,
+    "status_id": 2
+  },
+  {
+    "id": 140,
+    "groupe_id": 4,
+    "modificationDate": "2023-08-07",
+    "amount": -774,
+    "status_id": 2
+  },
+  {
+    "id": 141,
+    "groupe_id": 2,
+    "modificationDate": "2023-08-14",
+    "amount": -177,
+    "status_id": 2
+  },
+  {
+    "id": 142,
+    "groupe_id": 4,
+    "modificationDate": "2023-08-14",
+    "amount": -795,
+    "status_id": 2
+  },
+  {
+    "id": 143,
+    "groupe_id": 1,
+    "modificationDate": "2023-08-21",
+    "amount": -636,
+    "status_id": 2
+  },
+  {
+    "id": 144,
+    "groupe_id": 2,
+    "modificationDate": "2023-08-21",
+    "amount": -210,
+    "status_id": 2
+  },
+  {
+    "id": 145,
+    "groupe_id": 4,
+    "modificationDate": "2023-08-21",
+    "amount": -606,
+    "status_id": 2
+  },
+  {
+    "id": 146,
+    "groupe_id": 1,
+    "modificationDate": "2023-08-28",
+    "amount": -2001,
+    "status_id": 2
+  },
+  {
+    "id": 147,
+    "groupe_id": 2,
+    "modificationDate": "2023-08-28",
+    "amount": -2814,
+    "status_id": 2
+  },
+  {
+    "id": 148,
+    "groupe_id": 4,
+    "modificationDate": "2023-08-28",
+    "amount": -2352,
+    "status_id": 2
+  },
+  {
+    "id": 149,
+    "groupe_id": 5,
+    "modificationDate": "2023-08-28",
+    "amount": -213,
+    "status_id": 2
+  },
+  {
+    "id": 150,
+    "groupe_id": 1,
+    "modificationDate": "2023-09-04",
+    "amount": -2316,
+    "status_id": 2
+  },
+  {
+    "id": 151,
+    "groupe_id": 3,
+    "modificationDate": "2023-09-04",
+    "amount": -1023,
+    "status_id": 2
+  },
+  {
+    "id": 152,
+    "groupe_id": 4,
+    "modificationDate": "2023-09-04",
+    "amount": -1851,
+    "status_id": 2
+  },
+  {
+    "id": 153,
+    "groupe_id": 2,
+    "modificationDate": "2023-09-11",
+    "amount": -621,
+    "status_id": 2
+  },
+  {
+    "id": 154,
+    "groupe_id": 3,
+    "modificationDate": "2023-09-11",
+    "amount": -147,
+    "status_id": 2
+  },
+  {
+    "id": 155,
+    "groupe_id": 4,
+    "modificationDate": "2023-09-11",
+    "amount": -540,
+    "status_id": 2
+  },
+  {
+    "id": 156,
+    "groupe_id": 5,
+    "modificationDate": "2023-09-11",
+    "amount": -21,
+    "status_id": 2
+  },
+  {
+    "id": 157,
+    "groupe_id": 1,
+    "modificationDate": "2023-09-18",
+    "amount": -822,
+    "status_id": 2
+  },
+  {
+    "id": 158,
+    "groupe_id": 2,
+    "modificationDate": "2023-09-18",
+    "amount": -531,
+    "status_id": 2
+  },
+  {
+    "id": 159,
+    "groupe_id": 3,
+    "modificationDate": "2023-09-18",
+    "amount": -483,
+    "status_id": 2
+  },
+  {
+    "id": 160,
+    "groupe_id": 4,
+    "modificationDate": "2023-09-18",
+    "amount": -957,
+    "status_id": 2
+  },
+  {
+    "id": 161,
+    "groupe_id": 5,
+    "modificationDate": "2023-09-18",
+    "amount": -66,
+    "status_id": 2
+  },
+  {
+    "id": 162,
+    "groupe_id": 1,
+    "modificationDate": "2023-09-25",
+    "amount": -432,
+    "status_id": 2
+  },
+  {
+    "id": 163,
+    "groupe_id": 2,
+    "modificationDate": "2023-09-25",
+    "amount": -564,
+    "status_id": 2
+  },
+  {
+    "id": 164,
+    "groupe_id": 3,
+    "modificationDate": "2023-09-25",
+    "amount": -153,
+    "status_id": 2
+  },
+  {
+    "id": 165,
+    "groupe_id": 4,
+    "modificationDate": "2023-09-25",
+    "amount": -786,
+    "status_id": 2
+  },
+  {
+    "id": 166,
+    "groupe_id": 2,
+    "modificationDate": "2023-10-02",
+    "amount": -186,
+    "status_id": 2
+  },
+  {
+    "id": 167,
+    "groupe_id": 3,
+    "modificationDate": "2023-10-02",
+    "amount": -156,
+    "status_id": 2
+  },
+  {
+    "id": 168,
+    "groupe_id": 4,
+    "modificationDate": "2023-10-02",
+    "amount": -246,
+    "status_id": 2
+  },
+  {
+    "id": 169,
+    "groupe_id": 1,
+    "modificationDate": "2023-10-09",
+    "amount": -561,
+    "status_id": 2
+  },
+  {
+    "id": 170,
+    "groupe_id": 2,
+    "modificationDate": "2023-10-09",
+    "amount": -222,
+    "status_id": 2
+  },
+  {
+    "id": 171,
+    "groupe_id": 3,
+    "modificationDate": "2023-10-09",
+    "amount": -150,
+    "status_id": 2
+  },
+  {
+    "id": 172,
+    "groupe_id": 4,
+    "modificationDate": "2023-10-09",
+    "amount": -288,
+    "status_id": 2
+  },
+  {
+    "id": 173,
+    "groupe_id": 1,
+    "modificationDate": "2023-10-16",
+    "amount": -603,
+    "status_id": 2
+  },
+  {
+    "id": 174,
+    "groupe_id": 2,
+    "modificationDate": "2023-10-16",
+    "amount": -441,
+    "status_id": 2
+  },
+  {
+    "id": 175,
+    "groupe_id": 3,
+    "modificationDate": "2023-10-16",
+    "amount": -498,
+    "status_id": 2
+  },
+  {
+    "id": 176,
+    "groupe_id": 4,
+    "modificationDate": "2023-10-16",
+    "amount": -900,
+    "status_id": 2
+  },
+  {
+    "id": 177,
+    "groupe_id": 5,
+    "modificationDate": "2023-10-16",
+    "amount": -48,
+    "status_id": 2
+  },
+  {
+    "id": 178,
+    "groupe_id": 2,
+    "modificationDate": "2023-10-23",
+    "amount": -498,
+    "status_id": 2
+  },
+  {
+    "id": 179,
+    "groupe_id": 4,
+    "modificationDate": "2023-10-23",
+    "amount": -1122,
+    "status_id": 2
+  },
+  {
+    "id": 180,
+    "groupe_id": 1,
+    "modificationDate": "2023-10-30",
+    "amount": -363,
+    "status_id": 2
+  },
+  {
+    "id": 181,
+    "groupe_id": 2,
+    "modificationDate": "2023-10-30",
+    "amount": -642,
+    "status_id": 2
+  },
+  {
+    "id": 182,
+    "groupe_id": 4,
+    "modificationDate": "2023-10-30",
+    "amount": -912,
+    "status_id": 2
+  },
+  {
+    "id": 183,
+    "groupe_id": 1,
+    "modificationDate": "2023-11-06",
+    "amount": -249,
+    "status_id": 2
+  },
+  {
+    "id": 184,
+    "groupe_id": 2,
+    "modificationDate": "2023-11-06",
+    "amount": -354,
+    "status_id": 2
+  },
+  {
+    "id": 185,
+    "groupe_id": 3,
+    "modificationDate": "2023-11-06",
+    "amount": -231,
+    "status_id": 2
+  },
+  {
+    "id": 186,
+    "groupe_id": 4,
+    "modificationDate": "2023-11-06",
+    "amount": -375,
+    "status_id": 2
+  },
+  {
+    "id": 187,
+    "groupe_id": 1,
+    "modificationDate": "2023-11-13",
+    "amount": -630,
+    "status_id": 2
+  },
+  {
+    "id": 188,
+    "groupe_id": 2,
+    "modificationDate": "2023-11-13",
+    "amount": -513,
+    "status_id": 2
+  },
+  {
+    "id": 189,
+    "groupe_id": 4,
+    "modificationDate": "2023-11-13",
+    "amount": -738,
+    "status_id": 2
+  },
+  {
+    "id": 190,
+    "groupe_id": 1,
+    "modificationDate": "2023-11-20",
+    "amount": -621,
+    "status_id": 2
+  },
+  {
+    "id": 191,
+    "groupe_id": 4,
+    "modificationDate": "2023-11-20",
+    "amount": -1221,
+    "status_id": 2
+  },
+  {
+    "id": 192,
+    "groupe_id": 1,
+    "modificationDate": "2023-11-27",
+    "amount": -492,
+    "status_id": 2
+  },
+  {
+    "id": 193,
+    "groupe_id": 2,
+    "modificationDate": "2023-11-27",
+    "amount": -477,
+    "status_id": 2
+  },
+  {
+    "id": 194,
+    "groupe_id": 3,
+    "modificationDate": "2023-11-27",
+    "amount": -588,
+    "status_id": 2
+  },
+  {
+    "id": 195,
+    "groupe_id": 4,
+    "modificationDate": "2023-11-27",
+    "amount": -1278,
+    "status_id": 2
+  },
+  {
+    "id": 196,
+    "groupe_id": 1,
+    "modificationDate": "2023-12-04",
+    "amount": -849,
+    "status_id": 2
+  },
+  {
+    "id": 197,
+    "groupe_id": 2,
+    "modificationDate": "2023-12-04",
+    "amount": -333,
+    "status_id": 2
+  },
+  {
+    "id": 198,
+    "groupe_id": 4,
+    "modificationDate": "2023-12-04",
+    "amount": -318,
+    "status_id": 2
+  },
+  {
+    "id": 199,
+    "groupe_id": 1,
+    "modificationDate": "2023-12-11",
+    "amount": -219,
+    "status_id": 2
+  },
+  {
+    "id": 200,
+    "groupe_id": 2,
+    "modificationDate": "2023-12-11",
+    "amount": -741,
+    "status_id": 2
+  },
+  {
+    "id": 201,
+    "groupe_id": 3,
+    "modificationDate": "2023-12-11",
+    "amount": -423,
+    "status_id": 2
+  },
+  {
+    "id": 202,
+    "groupe_id": 4,
+    "modificationDate": "2023-12-11",
+    "amount": -1230,
+    "status_id": 2
+  },
+  {
+    "id": 203,
+    "groupe_id": 1,
+    "modificationDate": "2023-12-18",
+    "amount": -1773,
+    "status_id": 2
+  },
+  {
+    "id": 204,
+    "groupe_id": 2,
+    "modificationDate": "2023-12-18",
+    "amount": -1461,
+    "status_id": 2
+  },
+  {
+    "id": 205,
+    "groupe_id": 3,
+    "modificationDate": "2023-12-18",
+    "amount": -708,
+    "status_id": 2
+  },
+  {
+    "id": 206,
+    "groupe_id": 4,
+    "modificationDate": "2023-12-18",
+    "amount": -3198,
+    "status_id": 2
+  },
+  {
+    "id": 207,
+    "groupe_id": 5,
+    "modificationDate": "2023-12-18",
+    "amount": -228,
+    "status_id": 2
+  },
+  {
+    "id": 208,
+    "groupe_id": 2,
+    "modificationDate": "2023-12-25",
+    "amount": -1077,
+    "status_id": 2
+  },
+  {
+    "id": 209,
+    "groupe_id": 3,
+    "modificationDate": "2023-12-25",
+    "amount": -1308,
+    "status_id": 2
+  },
+  {
+    "id": 210,
+    "groupe_id": 4,
+    "modificationDate": "2023-12-25",
+    "amount": -2481,
+    "status_id": 2
+  },
+  {
+    "id": 211,
+    "groupe_id": 1,
+    "modificationDate": "2024-01-01",
+    "amount": -732,
+    "status_id": 2
+  },
+  {
+    "id": 212,
+    "groupe_id": 2,
+    "modificationDate": "2024-01-01",
+    "amount": -1071,
+    "status_id": 2
+  },
+  {
+    "id": 213,
+    "groupe_id": 3,
+    "modificationDate": "2024-01-01",
+    "amount": -1131,
+    "status_id": 2
+  },
+  {
+    "id": 214,
+    "groupe_id": 4,
+    "modificationDate": "2024-01-01",
+    "amount": -3492,
+    "status_id": 2
+  },
+  {
+    "id": 215,
+    "groupe_id": 1,
+    "modificationDate": "2024-01-08",
+    "amount": -630,
+    "status_id": 2
+  },
+  {
+    "id": 216,
+    "groupe_id": 2,
+    "modificationDate": "2024-01-08",
+    "amount": -840,
+    "status_id": 2
+  },
+  {
+    "id": 217,
+    "groupe_id": 3,
+    "modificationDate": "2024-01-08",
+    "amount": -135,
+    "status_id": 2
+  },
+  {
+    "id": 218,
+    "groupe_id": 4,
+    "modificationDate": "2024-01-08",
+    "amount": -555,
+    "status_id": 2
+  },
+  {
+    "id": 219,
+    "groupe_id": 3,
+    "modificationDate": "2024-01-15",
+    "amount": -156,
+    "status_id": 2
+  },
+  {
+    "id": 220,
+    "groupe_id": 4,
+    "modificationDate": "2024-01-15",
+    "amount": -288,
+    "status_id": 2
+  },
+  {
+    "id": 221,
+    "groupe_id": 1,
+    "modificationDate": "2024-01-22",
+    "amount": -219,
+    "status_id": 2
+  },
+  {
+    "id": 222,
+    "groupe_id": 2,
+    "modificationDate": "2024-01-22",
+    "amount": -321,
+    "status_id": 2
+  },
+  {
+    "id": 223,
+    "groupe_id": 3,
+    "modificationDate": "2024-01-22",
+    "amount": -129,
+    "status_id": 2
+  },
+  {
+    "id": 224,
+    "groupe_id": 4,
+    "modificationDate": "2024-01-22",
+    "amount": -942,
+    "status_id": 2
+  },
+  {
+    "id": 225,
+    "groupe_id": 1,
+    "modificationDate": "2024-01-29",
+    "amount": -552,
+    "status_id": 2
+  },
+  {
+    "id": 226,
+    "groupe_id": 2,
+    "modificationDate": "2024-01-29",
+    "amount": -504,
+    "status_id": 2
+  },
+  {
+    "id": 227,
+    "groupe_id": 3,
+    "modificationDate": "2024-01-29",
+    "amount": -567,
+    "status_id": 2
+  },
+  {
+    "id": 228,
+    "groupe_id": 4,
+    "modificationDate": "2024-01-29",
+    "amount": -855,
+    "status_id": 2
+  },
+  {
+    "id": 229,
+    "groupe_id": 1,
+    "modificationDate": "2024-02-05",
+    "amount": -198,
+    "status_id": 2
+  },
+  {
+    "id": 230,
+    "groupe_id": 2,
+    "modificationDate": "2024-02-05",
+    "amount": -510,
+    "status_id": 2
+  },
+  {
+    "id": 231,
+    "groupe_id": 3,
+    "modificationDate": "2024-02-05",
+    "amount": -231,
+    "status_id": 2
+  },
+  {
+    "id": 232,
+    "groupe_id": 4,
+    "modificationDate": "2024-02-05",
+    "amount": -807,
+    "status_id": 2
+  },
+  {
+    "id": 233,
+    "groupe_id": 1,
+    "modificationDate": "2024-02-12",
+    "amount": -180,
+    "status_id": 2
+  },
+  {
+    "id": 234,
+    "groupe_id": 2,
+    "modificationDate": "2024-02-12",
+    "amount": -435,
+    "status_id": 2
+  },
+  {
+    "id": 235,
+    "groupe_id": 4,
+    "modificationDate": "2024-02-12",
+    "amount": -1056,
+    "status_id": 2
+  },
+  {
+    "id": 236,
+    "groupe_id": 5,
+    "modificationDate": "2024-02-12",
+    "amount": -45,
+    "status_id": 2
+  },
+  {
+    "id": 237,
+    "groupe_id": 1,
+    "modificationDate": "2024-02-19",
+    "amount": -210,
+    "status_id": 2
+  },
+  {
+    "id": 238,
+    "groupe_id": 4,
+    "modificationDate": "2024-02-19",
+    "amount": -960,
+    "status_id": 2
+  },
+  {
+    "id": 239,
+    "groupe_id": 5,
+    "modificationDate": "2024-02-19",
+    "amount": -45,
+    "status_id": 2
+  },
+  {
+    "id": 240,
+    "groupe_id": 2,
+    "modificationDate": "2024-02-26",
+    "amount": -705,
+    "status_id": 2
+  },
+  {
+    "id": 241,
+    "groupe_id": 4,
+    "modificationDate": "2024-02-26",
+    "amount": -360,
+    "status_id": 2
+  },
+  {
+    "id": 242,
+    "groupe_id": 1,
+    "modificationDate": "2024-03-04",
+    "amount": -615,
+    "status_id": 2
+  },
+  {
+    "id": 243,
+    "groupe_id": 2,
+    "modificationDate": "2024-03-04",
+    "amount": -375,
+    "status_id": 2
+  },
+  {
+    "id": 244,
+    "groupe_id": 3,
+    "modificationDate": "2024-03-04",
+    "amount": -120,
+    "status_id": 2
+  },
+  {
+    "id": 245,
+    "groupe_id": 4,
+    "modificationDate": "2024-03-04",
+    "amount": -330,
+    "status_id": 2
+  },
+  {
+    "id": 246,
+    "groupe_id": 5,
+    "modificationDate": "2024-03-04",
+    "amount": -102,
+    "status_id": 2
+  },
+  {
+    "id": 247,
+    "groupe_id": 1,
+    "modificationDate": "2024-03-11",
+    "amount": -684,
+    "status_id": 2
+  },
+  {
+    "id": 248,
+    "groupe_id": 3,
+    "modificationDate": "2024-03-11",
+    "amount": -288,
+    "status_id": 2
+  },
+  {
+    "id": 249,
+    "groupe_id": 1,
+    "modificationDate": "2024-03-18",
+    "amount": -210,
+    "status_id": 2
+  },
+  {
+    "id": 250,
+    "groupe_id": 3,
+    "modificationDate": "2024-03-18",
+    "amount": -405,
+    "status_id": 2
+  },
+  {
+    "id": 251,
+    "groupe_id": 1,
+    "modificationDate": "2024-03-25",
+    "amount": -2148,
+    "status_id": 2
+  },
+  {
+    "id": 252,
+    "groupe_id": 2,
+    "modificationDate": "2024-03-25",
+    "amount": -1626,
+    "status_id": 2
+  },
+  {
+    "id": 253,
+    "groupe_id": 3,
+    "modificationDate": "2024-03-25",
+    "amount": -429,
+    "status_id": 2
+  },
+  {
+    "id": 254,
+    "groupe_id": 4,
+    "modificationDate": "2024-03-25",
+    "amount": -3309,
+    "status_id": 2
+  },
+  {
+    "id": 255,
+    "groupe_id": 2,
+    "modificationDate": "2024-04-01",
+    "amount": -1062,
+    "status_id": 2
+  },
+  {
+    "id": 256,
+    "groupe_id": 3,
+    "modificationDate": "2024-04-01",
+    "amount": -819,
+    "status_id": 2
+  },
+  {
+    "id": 257,
+    "groupe_id": 4,
+    "modificationDate": "2024-04-01",
+    "amount": -2220,
+    "status_id": 2
+  },
+  {
+    "id": 258,
+    "groupe_id": 1,
+    "modificationDate": "2024-04-08",
+    "amount": -1602,
+    "status_id": 2
+  },
+  {
+    "id": 259,
+    "groupe_id": 4,
+    "modificationDate": "2024-04-08",
+    "amount": -2472,
+    "status_id": 2
+  },
+  {
+    "id": 260,
+    "groupe_id": 1,
+    "modificationDate": "2024-04-15",
+    "amount": -789,
+    "status_id": 2
+  },
+  {
+    "id": 261,
+    "groupe_id": 2,
+    "modificationDate": "2024-04-15",
+    "amount": -816,
+    "status_id": 2
+  },
+  {
+    "id": 262,
+    "groupe_id": 3,
+    "modificationDate": "2024-04-15",
+    "amount": -957,
+    "status_id": 2
+  },
+  {
+    "id": 263,
+    "groupe_id": 4,
+    "modificationDate": "2024-04-15",
+    "amount": -1032,
+    "status_id": 2
+  },
+  {
+    "id": 264,
+    "groupe_id": 1,
+    "modificationDate": "2024-04-22",
+    "amount": -2913,
+    "status_id": 2
+  },
+  {
+    "id": 265,
+    "groupe_id": 3,
+    "modificationDate": "2024-04-22",
+    "amount": -1044,
+    "status_id": 2
+  },
+  {
+    "id": 266,
+    "groupe_id": 4,
+    "modificationDate": "2024-04-22",
+    "amount": -1566,
+    "status_id": 2
+  },
+  {
+    "id": 267,
+    "groupe_id": 1,
+    "modificationDate": "2024-04-29",
+    "amount": -441,
+    "status_id": 2
+  },
+  {
+    "id": 268,
+    "groupe_id": 2,
+    "modificationDate": "2024-04-29",
+    "amount": -222,
+    "status_id": 2
+  },
+  {
+    "id": 269,
+    "groupe_id": 3,
+    "modificationDate": "2024-04-29",
+    "amount": -345,
+    "status_id": 2
+  },
+  {
+    "id": 270,
+    "groupe_id": 4,
+    "modificationDate": "2024-04-29",
+    "amount": -972,
+    "status_id": 2
+  },
+  {
+    "id": 271,
+    "groupe_id": 1,
+    "modificationDate": "2024-05-06",
+    "amount": -834,
+    "status_id": 2
+  },
+  {
+    "id": 272,
+    "groupe_id": 3,
+    "modificationDate": "2024-05-06",
+    "amount": -336,
+    "status_id": 2
+  },
+  {
+    "id": 273,
+    "groupe_id": 4,
+    "modificationDate": "2024-05-06",
+    "amount": -897,
+    "status_id": 2
+  },
+  {
+    "id": 274,
+    "groupe_id": 1,
+    "modificationDate": "2024-05-13",
+    "amount": -678,
+    "status_id": 2
+  },
+  {
+    "id": 275,
+    "groupe_id": 2,
+    "modificationDate": "2024-05-13",
+    "amount": -156,
+    "status_id": 2
+  },
+  {
+    "id": 276,
+    "groupe_id": 4,
+    "modificationDate": "2024-05-13",
+    "amount": -564,
+    "status_id": 2
+  },
+  {
+    "id": 277,
+    "groupe_id": 2,
+    "modificationDate": "2024-05-20",
+    "amount": -186,
+    "status_id": 2
+  },
+  {
+    "id": 278,
+    "groupe_id": 4,
+    "modificationDate": "2024-05-20",
+    "amount": -744,
+    "status_id": 2
+  },
+  {
+    "id": 279,
+    "groupe_id": 5,
+    "modificationDate": "2024-05-20",
+    "amount": -69,
+    "status_id": 2
+  },
+  {
+    "id": 280,
+    "groupe_id": 1,
+    "modificationDate": "2024-05-27",
+    "amount": -612,
+    "status_id": 2
+  },
+  {
+    "id": 281,
+    "groupe_id": 2,
+    "modificationDate": "2024-05-27",
+    "amount": -471,
+    "status_id": 2
+  },
+  {
+    "id": 282,
+    "groupe_id": 2,
+    "modificationDate": "2024-06-03",
+    "amount": -837,
+    "status_id": 2
+  },
+  {
+    "id": 283,
+    "groupe_id": 3,
+    "modificationDate": "2024-06-03",
+    "amount": -462,
+    "status_id": 2
+  },
+  {
+    "id": 284,
+    "groupe_id": 4,
+    "modificationDate": "2024-06-03",
+    "amount": -1062,
+    "status_id": 2
+  },
+  {
+    "id": 285,
+    "groupe_id": 2,
+    "modificationDate": "2024-06-10",
+    "amount": -651,
+    "status_id": 2
+  },
+  {
+    "id": 286,
+    "groupe_id": 4,
+    "modificationDate": "2024-06-10",
+    "amount": -1248,
+    "status_id": 2
+  },
+  {
+    "id": 287,
+    "groupe_id": 1,
+    "modificationDate": "2024-06-17",
+    "amount": -2664,
+    "status_id": 2
+  },
+  {
+    "id": 288,
+    "groupe_id": 2,
+    "modificationDate": "2024-06-17",
+    "amount": -1098,
+    "status_id": 2
+  },
+  {
+    "id": 289,
+    "groupe_id": 3,
+    "modificationDate": "2024-06-17",
+    "amount": -1737,
+    "status_id": 2
+  },
+  {
+    "id": 290,
+    "groupe_id": 4,
+    "modificationDate": "2024-06-17",
+    "amount": -1281,
+    "status_id": 2
+  },
+  {
+    "id": 291,
+    "groupe_id": 1,
+    "modificationDate": "2024-06-24",
+    "amount": -2280,
+    "status_id": 2
+  },
+  {
+    "id": 292,
+    "groupe_id": 2,
+    "modificationDate": "2024-06-24",
+    "amount": -1749,
+    "status_id": 2
+  },
+  {
+    "id": 293,
+    "groupe_id": 4,
+    "modificationDate": "2024-06-24",
+    "amount": -4368,
+    "status_id": 2
+  },
+  {
+    "id": 294,
+    "groupe_id": 5,
+    "modificationDate": "2024-06-24",
+    "amount": -168,
+    "status_id": 2
+  },
+  {
+    "id": 295,
+    "groupe_id": 1,
+    "modificationDate": "2024-07-01",
+    "amount": -753,
+    "status_id": 2
+  },
+  {
+    "id": 296,
+    "groupe_id": 4,
+    "modificationDate": "2024-07-01",
+    "amount": -873,
+    "status_id": 2
+  },
+  {
+    "id": 297,
+    "groupe_id": 1,
+    "modificationDate": "2024-07-08",
+    "amount": -222,
+    "status_id": 2
+  },
+  {
+    "id": 298,
+    "groupe_id": 2,
+    "modificationDate": "2024-07-08",
+    "amount": -303,
+    "status_id": 2
+  },
+  {
+    "id": 299,
+    "groupe_id": 3,
+    "modificationDate": "2024-07-08",
+    "amount": -549,
+    "status_id": 2
+  },
+  {
+    "id": 300,
+    "groupe_id": 2,
+    "modificationDate": "2024-07-15",
+    "amount": -168,
+    "status_id": 2
+  },
+  {
+    "id": 301,
+    "groupe_id": 3,
+    "modificationDate": "2024-07-15",
+    "amount": -186,
+    "status_id": 2
+  },
+  {
+    "id": 302,
+    "groupe_id": 4,
+    "modificationDate": "2024-07-15",
+    "amount": -1302,
+    "status_id": 2
+  },
+  {
+    "id": 303,
+    "groupe_id": 1,
+    "modificationDate": "2024-07-22",
+    "amount": -864,
+    "status_id": 2
+  },
+  {
+    "id": 304,
+    "groupe_id": 2,
+    "modificationDate": "2024-07-22",
+    "amount": -540,
+    "status_id": 2
+  },
+  {
+    "id": 305,
+    "groupe_id": 3,
+    "modificationDate": "2024-07-22",
+    "amount": -357,
+    "status_id": 2
+  },
+  {
+    "id": 306,
+    "groupe_id": 4,
+    "modificationDate": "2024-07-22",
+    "amount": -732,
+    "status_id": 2
+  },
+  {
+    "id": 307,
+    "groupe_id": 2,
+    "modificationDate": "2024-07-29",
+    "amount": -798,
+    "status_id": 2
+  },
+  {
+    "id": 308,
+    "groupe_id": 4,
+    "modificationDate": "2024-07-29",
+    "amount": -345,
+    "status_id": 2
+  },
+  {
+    "id": 309,
+    "groupe_id": 1,
+    "modificationDate": "2024-08-05",
+    "amount": -222,
+    "status_id": 2
+  },
+  {
+    "id": 310,
+    "groupe_id": 4,
+    "modificationDate": "2024-08-05",
+    "amount": -906,
+    "status_id": 2
+  },
+  {
+    "id": 311,
+    "groupe_id": 1,
+    "modificationDate": "2024-08-12",
+    "amount": -216,
+    "status_id": 2
+  },
+  {
+    "id": 312,
+    "groupe_id": 2,
+    "modificationDate": "2024-08-12",
+    "amount": -567,
+    "status_id": 2
+  },
+  {
+    "id": 313,
+    "groupe_id": 3,
+    "modificationDate": "2024-08-12",
+    "amount": -633,
+    "status_id": 2
+  },
+  {
+    "id": 314,
+    "groupe_id": 4,
+    "modificationDate": "2024-08-12",
+    "amount": -852,
+    "status_id": 2
+  },
+  {
+    "id": 315,
+    "groupe_id": 5,
+    "modificationDate": "2024-08-12",
+    "amount": -75,
+    "status_id": 2
+  },
+  {
+    "id": 316,
+    "groupe_id": 1,
+    "modificationDate": "2024-08-19",
+    "amount": -318,
+    "status_id": 2
+  },
+  {
+    "id": 317,
+    "groupe_id": 2,
+    "modificationDate": "2024-08-19",
+    "amount": -348,
+    "status_id": 2
+  },
+  {
+    "id": 318,
+    "groupe_id": 4,
+    "modificationDate": "2024-08-19",
+    "amount": -846,
+    "status_id": 2
+  },
+  {
+    "id": 319,
+    "groupe_id": 5,
+    "modificationDate": "2024-08-19",
+    "amount": -24,
+    "status_id": 2
+  },
+  {
+    "id": 320,
+    "groupe_id": 1,
+    "modificationDate": "2024-08-26",
+    "amount": -237,
+    "status_id": 2
+  },
+  {
+    "id": 321,
+    "groupe_id": 2,
+    "modificationDate": "2024-08-26",
+    "amount": -726,
+    "status_id": 2
+  },
+  {
+    "id": 322,
+    "groupe_id": 3,
+    "modificationDate": "2024-08-26",
+    "amount": -135,
+    "status_id": 2
+  },
+  {
+    "id": 323,
+    "groupe_id": 4,
+    "modificationDate": "2024-08-26",
+    "amount": -885,
+    "status_id": 2
+  },
+  {
+    "id": 324,
+    "groupe_id": 1,
+    "modificationDate": "2024-09-02",
+    "amount": -666,
+    "status_id": 2
+  },
+  {
+    "id": 325,
+    "groupe_id": 2,
+    "modificationDate": "2024-09-02",
+    "amount": -597,
+    "status_id": 2
+  },
+  {
+    "id": 326,
+    "groupe_id": 3,
+    "modificationDate": "2024-09-02",
+    "amount": -330,
+    "status_id": 2
+  },
+  {
+    "id": 327,
+    "groupe_id": 4,
+    "modificationDate": "2024-09-02",
+    "amount": -1119,
+    "status_id": 2
+  },
+  {
+    "id": 328,
+    "groupe_id": 4,
+    "modificationDate": "2024-09-09",
+    "amount": -1005,
+    "status_id": 2
+  },
+  {
+    "id": 329,
+    "groupe_id": 1,
+    "modificationDate": "2024-09-16",
+    "amount": -477,
+    "status_id": 2
+  },
+  {
+    "id": 330,
+    "groupe_id": 2,
+    "modificationDate": "2024-09-16",
+    "amount": -216,
+    "status_id": 2
+  },
+  {
+    "id": 331,
+    "groupe_id": 5,
+    "modificationDate": "2024-09-16",
+    "amount": -81,
+    "status_id": 2
+  },
+  {
+    "id": 332,
+    "groupe_id": 1,
+    "modificationDate": "2024-09-23",
+    "amount": -735,
+    "status_id": 2
+  },
+  {
+    "id": 333,
+    "groupe_id": 2,
+    "modificationDate": "2024-09-23",
+    "amount": -351,
+    "status_id": 2
+  },
+  {
+    "id": 334,
+    "groupe_id": 5,
+    "modificationDate": "2024-09-23",
+    "amount": -57,
+    "status_id": 2
+  },
+  {
+    "id": 335,
+    "groupe_id": 1,
+    "modificationDate": "2024-09-30",
+    "amount": -840,
+    "status_id": 2
+  },
+  {
+    "id": 336,
+    "groupe_id": 2,
+    "modificationDate": "2024-09-30",
+    "amount": -879,
+    "status_id": 2
+  },
+  {
+    "id": 337,
+    "groupe_id": 3,
+    "modificationDate": "2024-09-30",
+    "amount": -231,
+    "status_id": 2
+  },
+  {
+    "id": 338,
+    "groupe_id": 4,
+    "modificationDate": "2024-09-30",
+    "amount": -906,
+    "status_id": 2
+  },
+  {
+    "id": 339,
+    "groupe_id": 5,
+    "modificationDate": "2024-09-30",
+    "amount": -21,
+    "status_id": 2
+  },
+  {
+    "id": 340,
+    "groupe_id": 1,
+    "modificationDate": "2024-10-07",
+    "amount": -483,
+    "status_id": 2
+  },
+  {
+    "id": 341,
+    "groupe_id": 2,
+    "modificationDate": "2024-10-07",
+    "amount": -357,
+    "status_id": 2
+  },
+  {
+    "id": 342,
+    "groupe_id": 3,
+    "modificationDate": "2024-10-07",
+    "amount": -438,
+    "status_id": 2
+  },
+  {
+    "id": 343,
+    "groupe_id": 4,
+    "modificationDate": "2024-10-07",
+    "amount": -840,
+    "status_id": 2
+  },
+  {
+    "id": 344,
+    "groupe_id": 2,
+    "modificationDate": "2024-10-14",
+    "amount": -192,
+    "status_id": 2
+  },
+  {
+    "id": 345,
+    "groupe_id": 4,
+    "modificationDate": "2024-10-14",
+    "amount": -933,
+    "status_id": 2
+  },
+  {
+    "id": 346,
+    "groupe_id": 1,
+    "modificationDate": "2024-10-21",
+    "amount": -723,
+    "status_id": 2
+  },
+  {
+    "id": 347,
+    "groupe_id": 2,
+    "modificationDate": "2024-10-21",
+    "amount": -306,
+    "status_id": 2
+  },
+  {
+    "id": 348,
+    "groupe_id": 3,
+    "modificationDate": "2024-10-21",
+    "amount": -123,
+    "status_id": 2
+  },
+  {
+    "id": 349,
+    "groupe_id": 4,
+    "modificationDate": "2024-10-21",
+    "amount": -885,
+    "status_id": 2
+  },
+  {
+    "id": 350,
+    "groupe_id": 1,
+    "modificationDate": "2024-10-28",
+    "amount": -414,
+    "status_id": 2
+  },
+  {
+    "id": 351,
+    "groupe_id": 2,
+    "modificationDate": "2024-10-28",
+    "amount": -582,
+    "status_id": 2
+  },
+  {
+    "id": 352,
+    "groupe_id": 3,
+    "modificationDate": "2024-10-28",
+    "amount": -327,
+    "status_id": 2
+  },
+  {
+    "id": 353,
+    "groupe_id": 4,
+    "modificationDate": "2024-10-28",
+    "amount": -465,
+    "status_id": 2
+  },
+  {
+    "id": 354,
+    "groupe_id": 1,
+    "modificationDate": "2024-11-04",
+    "amount": -726,
+    "status_id": 2
+  },
+  {
+    "id": 355,
+    "groupe_id": 2,
+    "modificationDate": "2024-11-04",
+    "amount": -315,
+    "status_id": 2
+  },
+  {
+    "id": 356,
+    "groupe_id": 3,
+    "modificationDate": "2024-11-04",
+    "amount": -183,
+    "status_id": 2
+  },
+  {
+    "id": 357,
+    "groupe_id": 4,
+    "modificationDate": "2024-11-04",
+    "amount": -747,
+    "status_id": 2
+  },
+  {
+    "id": 358,
+    "groupe_id": 5,
+    "modificationDate": "2024-11-04",
+    "amount": -27,
+    "status_id": 2
+  },
+  {
+    "id": 359,
+    "groupe_id": 3,
+    "modificationDate": "2024-11-11",
+    "amount": -486,
+    "status_id": 2
+  },
+  {
+    "id": 360,
+    "groupe_id": 4,
+    "modificationDate": "2024-11-11",
+    "amount": -1020,
+    "status_id": 2
+  },
+  {
+    "id": 361,
+    "groupe_id": 1,
+    "modificationDate": "2024-11-18",
+    "amount": -792,
+    "status_id": 2
+  },
+  {
+    "id": 362,
+    "groupe_id": 2,
+    "modificationDate": "2024-11-18",
+    "amount": -201,
+    "status_id": 2
+  },
+  {
+    "id": 363,
+    "groupe_id": 3,
+    "modificationDate": "2024-11-18",
+    "amount": -399,
+    "status_id": 2
+  },
+  {
+    "id": 364,
+    "groupe_id": 4,
+    "modificationDate": "2024-11-18",
+    "amount": -390,
+    "status_id": 2
+  },
+  {
+    "id": 365,
+    "groupe_id": 5,
+    "modificationDate": "2024-11-18",
+    "amount": -24,
+    "status_id": 2
+  },
+  {
+    "id": 366,
+    "groupe_id": 1,
+    "modificationDate": "2024-11-25",
+    "amount": -681,
+    "status_id": 2
+  },
+  {
+    "id": 367,
+    "groupe_id": 2,
+    "modificationDate": "2024-11-25",
+    "amount": -756,
+    "status_id": 2
+  },
+  {
+    "id": 368,
+    "groupe_id": 3,
+    "modificationDate": "2024-11-25",
+    "amount": -432,
+    "status_id": 2
+  },
+  {
+    "id": 369,
+    "groupe_id": 4,
+    "modificationDate": "2024-11-25",
+    "amount": -306,
+    "status_id": 2
+  },
+  {
+    "id": 370,
+    "groupe_id": 2,
+    "modificationDate": "2024-12-02",
+    "amount": -213,
+    "status_id": 2
+  },
+  {
+    "id": 371,
+    "groupe_id": 3,
+    "modificationDate": "2024-12-02",
+    "amount": -435,
+    "status_id": 2
+  },
+  {
+    "id": 372,
+    "groupe_id": 4,
+    "modificationDate": "2024-12-02",
+    "amount": -606,
+    "status_id": 2
+  },
+  {
+    "id": 373,
+    "groupe_id": 1,
+    "modificationDate": "2024-12-09",
+    "amount": -885,
+    "status_id": 2
+  },
+  {
+    "id": 374,
+    "groupe_id": 2,
+    "modificationDate": "2024-12-09",
+    "amount": -360,
+    "status_id": 2
+  },
+  {
+    "id": 375,
+    "groupe_id": 3,
+    "modificationDate": "2024-12-09",
+    "amount": -585,
+    "status_id": 2
+  },
+  {
+    "id": 376,
+    "groupe_id": 4,
+    "modificationDate": "2024-12-09",
+    "amount": -1263,
+    "status_id": 2
+  },
+  {
+    "id": 377,
+    "groupe_id": 5,
+    "modificationDate": "2024-12-09",
+    "amount": -21,
+    "status_id": 2
+  },
+  {
+    "id": 378,
+    "groupe_id": 1,
+    "modificationDate": "2024-12-16",
+    "amount": -237,
+    "status_id": 2
+  },
+  {
+    "id": 379,
+    "groupe_id": 2,
+    "modificationDate": "2024-12-16",
+    "amount": -354,
+    "status_id": 2
+  },
+  {
+    "id": 380,
+    "groupe_id": 4,
+    "modificationDate": "2024-12-16",
+    "amount": -570,
+    "status_id": 2
+  },
+  {
+    "id": 381,
+    "groupe_id": 5,
+    "modificationDate": "2024-12-16",
+    "amount": -24,
+    "status_id": 2
+  },
+  {
+    "id": 382,
+    "groupe_id": 1,
+    "modificationDate": "2024-12-23",
+    "amount": -1443,
+    "status_id": 2
+  },
+  {
+    "id": 383,
+    "groupe_id": 2,
+    "modificationDate": "2024-12-23",
+    "amount": -1119,
+    "status_id": 2
+  },
+  {
+    "id": 384,
+    "groupe_id": 3,
+    "modificationDate": "2024-12-23",
+    "amount": -831,
+    "status_id": 2
+  },
+  {
+    "id": 385,
+    "groupe_id": 4,
+    "modificationDate": "2024-12-23",
+    "amount": -954,
+    "status_id": 2
+  },
+  {
+    "id": 386,
+    "groupe_id": 1,
+    "modificationDate": "2024-12-30",
+    "amount": -1002,
+    "status_id": 2
+  },
+  {
+    "id": 387,
+    "groupe_id": 3,
+    "modificationDate": "2024-12-30",
+    "amount": -876,
+    "status_id": 2
+  },
+  {
+    "id": 388,
+    "groupe_id": 4,
+    "modificationDate": "2024-12-30",
+    "amount": -3099,
+    "status_id": 2
+  }
+]

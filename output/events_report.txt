@@ -1,0 +1,143 @@
+
+┌────────────────────────────────────────────────────────────────┐
+│  CONSTRUCTION DU CALENDRIER DES ÉVÉNEMENTS                     │
+└────────────────────────────────────────────────────────────────┘
+  ·  Plage couverte : 2023 → 2026
+
+┌────────────────────────────────────────────────────────────────┐
+│  MODULE 1  —  CALENDRIER ISLAMIQUE                             │
+└────────────────────────────────────────────────────────────────┘
+  ⚠  hijridate non installé — pip install hijridate==2.3.0
+  ⚠  Calendrier islamique désactivé — utilisation des semaines approximatives
+  ✓  2023  Ramadan            : 2023-03-23 → 2023-04-20  (×2.0)
+  ✓  2023  Aïd el-Fitr        : 2023-04-21 → 2023-04-23  (×2.0)
+  ✓  2023  Aïd el-Adha        : 2023-06-27 → 2023-06-29  (×2.0)
+  ✓  2024  Ramadan            : 2024-03-11 → 2024-04-09  (×2.0)
+  ✓  2024  Aïd el-Fitr        : 2024-04-10 → 2024-04-12  (×2.0)
+  ✓  2024  Aïd el-Adha        : 2024-06-16 → 2024-06-18  (×2.0)
+  ✓  2025  Ramadan            : 2025-03-01 → 2025-03-29  (×2.0)
+  ✓  2025  Aïd el-Fitr        : 2025-03-30 → 2025-04-01  (×2.0)
+  ✓  2025  Aïd el-Adha        : 2025-06-06 → 2025-06-08  (×2.0)
+
+┌────────────────────────────────────────────────────────────────┐
+│  MODULE 2  —  ÉVÉNEMENTS FIXES GRÉGORIENS                      │
+└────────────────────────────────────────────────────────────────┘
+  ✓  Fête nationale tunisienne
+  ✓  Réveillon / Nouvel An
+  ✓  Rentrée scolaire
+
+┌────────────────────────────────────────────────────────────────┐
+│  MODULE 3  —  DÉTECTION AUTOMATIQUE PICS RÉCURRENTS            │
+└────────────────────────────────────────────────────────────────┘
+  ✓  Semaine ISO  1  ×3.8  →  détecté sur [2024, 2024, 2024, 2023, 2024] (5 ans)
+  ✓  Semaine ISO  2  ×0.8  →  détecté sur [2023, 2024] (2 ans)
+  ✓  Semaine ISO  7  ×1.0  →  détecté sur [2023, 2024] (2 ans)
+  ✓  Semaine ISO  8  ×0.9  →  détecté sur [2023, 2024] (2 ans)
+  ✓  Semaine ISO 13  ×3.2  →  détecté sur [2024, 2024, 2024] (3 ans)
+  ✓  Semaine ISO 14  ×2.0  →  détecté sur [2023, 2024, 2024, 2023, 2024] (5 ans)
+  ✓  Semaine ISO 15  ×1.9  →  détecté sur [2023, 2024, 2024] (3 ans)
+  ✓  Semaine ISO 16  ×1.7  →  détecté sur [2024, 2024, 2024] (3 ans)
+  ✓  Semaine ISO 17  ×2.4  →  détecté sur [2023, 2024, 2024, 2023, 2024] (5 ans)
+  ✓  Semaine ISO 18  ×0.9  →  détecté sur [2023, 2024] (2 ans)
+  ✓  Semaine ISO 19  ×1.3  →  détecté sur [2024, 2024] (2 ans)
+  ✓  Semaine ISO 22  ×3.1  →  détecté sur [2023, 2023] (2 ans)
+  ✓  Semaine ISO 23  ×2.9  →  détecté sur [2023, 2023, 2024, 2023, 2024] (5 ans)
+  ✓  Semaine ISO 24  ×2.6  →  détecté sur [2023, 2023, 2023, 2024] (4 ans)
+  ✓  Semaine ISO 25  ×3.2  →  détecté sur [2023, 2024, 2023, 2024, 2023, 2024, 2023, 2024] (8 ans)
+  ✓  Semaine ISO 26  ×3.3  →  détecté sur [2023, 2024, 2023, 2024, 2023, 2023, 2024] (7 ans)
+  ✓  Semaine ISO 29  ×1.1  →  détecté sur [2023, 2024] (2 ans)
+  ✓  Semaine ISO 30  ×1.3  →  détecté sur [2024, 2023] (2 ans)
+  ✓  Semaine ISO 35  ×2.2  →  détecté sur [2023, 2023, 2023, 2024] (4 ans)
+  ✓  Semaine ISO 36  ×2.1  →  détecté sur [2023, 2023, 2023, 2024] (4 ans)
+  ✓  Semaine ISO 38  ×1.1  →  détecté sur [2023, 2023] (2 ans)
+  ✓  Semaine ISO 40  ×1.1  →  détecté sur [2024, 2024, 2024] (3 ans)
+  ✓  Semaine ISO 42  ×1.0  →  détecté sur [2023, 2024] (2 ans)
+  ✓  Semaine ISO 43  ×1.1  →  détecté sur [2023, 2024] (2 ans)
+  ✓  Semaine ISO 50  ×1.2  →  détecté sur [2024, 2023, 2024] (3 ans)
+  ✓  Semaine ISO 51  ×2.6  →  détecté sur [2023, 2023, 2023] (3 ans)
+  ✓  Semaine ISO 52  ×2.4  →  détecté sur [2024, 2023, 2024, 2023, 2024, 2023, 2024] (7 ans)
+
+┌────────────────────────────────────────────────────────────────┐
+│  MODULE 4  —  DÉTECTION ANNIVERSAIRES DEPUIS CAMPAGNES         │
+└────────────────────────────────────────────────────────────────┘
+  ✓  Groupe 1  Noel                  03/01  ×1.21  →  [2023, 2025]
+  ✓  Groupe 1  Noel                  04/01  ×2.19  →  [2023, 2024]
+  ✓  Groupe 1  Événement récurrent 23 Fév  23/02  ×1.42  →  [2023, 2024]
+  ✓  Groupe 1  Ramadan               10/04  ×1.75  →  [2023, 2024]
+  ✓  Groupe 1  Eid                   24/04  ×2.02  →  [2023, 2024]
+  ✓  Groupe 1  Ramadan               21/06  ×7.37  →  [2023, 2024]
+  ✓  Groupe 1  Eid                   26/06  ×1.94  →  [2023, 2024]
+  ✓  Groupe 1  Eid                   28/06  ×3.16  →  [2023, 2024]
+  ✓  Groupe 1  Eid                   04/09  ×2.4  →  [2023, 2024]
+  ✓  Groupe 1  Événement récurrent 31 Oct  31/10  ×1.21  →  [2023, 2024]
+  ✓  Groupe 4  Noel                  01/01  ×2.61  →  [2024, 2025]
+  ✓  Groupe 4  Noel                  03/01  ×2.54  →  [2023, 2024, 2025]
+  ✓  Groupe 4  Noel                  05/01  ×1.73  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 24 Jan  24/01  ×1.35  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 31 Jan  31/01  ×1.29  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 14 Fév  14/02  ×1.32  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 15 Fév  15/02  ×2.31  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 20 Fév  20/02  ×1.66  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 21 Fév  21/02  ×1.89  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 7 Mar  07/03  ×1.52  →  [2023, 2024]
+  ✓  Groupe 4  Ramadan               27/03  ×1.53  →  [2023, 2024]
+  ✓  Groupe 4  Ramadan               03/04  ×3.2  →  [2023, 2024]
+  ✓  Groupe 4  Ramadan               10/04  ×4.3  →  [2023, 2024]
+  ✓  Groupe 4  Ramadan               19/04  ×1.67  →  [2023, 2024]
+  ✓  Groupe 4  Ramadan               12/06  ×3.09  →  [2023, 2024]
+  ✓  Groupe 4  Eid                   28/06  ×5.94  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 4 Juil  04/07  ×1.33  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 9 Aoû  09/08  ×2.19  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 16 Aoû  16/08  ×1.81  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 22 Aoû  22/08  ×1.22  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 23 Aoû  23/08  ×1.21  →  [2023, 2024]
+  ✓  Groupe 4  Eid                   29/08  ×2.79  →  [2023, 2024]
+  ✓  Groupe 4  Eid                   04/09  ×2.06  →  [2023, 2024]
+  ✓  Groupe 4  Eid                   05/09  ×3.23  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 31 Oct  31/10  ×1.61  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 6 Nov  06/11  ×1.57  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 14 Nov  14/11  ×1.4  →  [2023, 2024]
+  ✓  Groupe 4  Événement récurrent 12 Déc  12/12  ×2.82  →  [2023, 2024]
+  ✓  Groupe 4  Noel                  19/12  ×1.51  →  [2023, 2024]
+  ✓  Groupe 4  Noel                  20/12  ×2.75  →  [2023, 2024]
+  ✓  Groupe 2  Événement récurrent 12 Jan  12/01  ×1.34  →  [2023, 2024]
+  ✓  Groupe 2  Ramadan               03/04  ×1.48  →  [2023, 2024]
+  ✓  Groupe 2  Ramadan               06/06  ×1.35  →  [2023, 2024]
+  ✓  Groupe 2  Ramadan               07/06  ×2.84  →  [2023, 2024]
+  ✓  Groupe 2  Ramadan               14/06  ×1.26  →  [2023, 2024]
+  ✓  Groupe 2  Ramadan               21/06  ×2.09  →  [2023, 2024]
+  ✓  Groupe 2  Eid                   28/06  ×3.24  →  [2023, 2024]
+  ✓  Groupe 2  Eid                   30/08  ×3.29  →  [2023, 2024]
+  ✓  Groupe 2  Événement récurrent 31 Oct  31/10  ×1.47  →  [2023, 2024]
+  ✓  Groupe 2  Noel                  26/12  ×1.47  →  [2023, 2024]
+  ✓  Groupe 3  Eid                   26/04  ×1.32  →  [2023, 2024]
+  ✓  Groupe 3  Ramadan               20/06  ×1.63  →  [2023, 2024]
+  ✓  Groupe 3  Eid                   06/09  ×1.33  →  [2023, 2024]
+
+┌────────────────────────────────────────────────────────────────┐
+│  MODULE 5  —  ÉVÉNEMENTS PERSONNALISÉS (custom_events.json)    │
+└────────────────────────────────────────────────────────────────┘
+  ·  Aucun fichier custom_events.json trouvé — pour en ajouter :
+  ·    créer data/custom_events.json avec la liste de vos événements
+  ✓  events_calendar.json  →  calendrier complet sauvegardé
+
+┌────────────────────────────────────────────────────────────────┐
+│  RÉSUMÉ                                                        │
+└────────────────────────────────────────────────────────────────┘
+  ┌──────────────────────────────────────────────┐
+  │  Événements islamiques    :    9              │
+  │  Événements fixes         :   12              │
+  │  Pics récurrents détectés :   27              │
+  │  Anniversaires détectés   :   53              │
+  │  Événements personnalisés :    0              │
+  └──────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────┐
+│  DÉMONSTRATION — get_evenement_pour_date()                     │
+└────────────────────────────────────────────────────────────────┘
+  2024-03-13  →  Ramadan                 ×2.0  [ACTIF]
+  2025-03-05  →  Ramadan                 ×2.0  [ACTIF]
+  2024-04-10  →  Ramadan                 ×4.3  [ACTIF]
+  2024-12-25  →  Pic récurrent S52       ×2.4  [ACTIF]
+  2024-06-15  →  Ramadan                 ×3.1  
+  2024-09-03  →  Eid                     ×3.2  
