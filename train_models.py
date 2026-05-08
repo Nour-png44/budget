@@ -13,7 +13,7 @@
 ║                                                                  ║
 ║  SORTIE  → output/model_rf_7j.pkl     (modèle horizon 7 jours)  ║
 ║            output/model_rf_14j.pkl    (modèle horizon 14 jours) ║
-║            output/model_rf_21j.pkl    (modèle horizon 21 jours) ║
+║            output/model_rf_30j.pkl    (modèle horizon 30 jours) ║
 ║            output/training_report.txt (résultats complets)       ║
 ║                                                                  ║
 ║  SPLIT TEMPOREL (aucune fuite de données)                        ║
@@ -37,22 +37,27 @@ OUT  = os.path.join(BASE, "output")
 # précision et généralisation (éviter le surapprentissage).
 CONFIG_RF = dict(
     n_estimators      = 200,   # nombre d'arbres : plus = meilleur mais plus lent
-    max_depth         = 10,    # profondeur max : limite la complexité
-    min_samples_leaf  = 3,     # min. observations par feuille : évite le surfit
+    # B2 : max_depth réduit de 10 → 7 et min_samples_leaf augmenté de 3 → 5
+    # pour réduire le surapprentissage (écart train/test ~47% sur 14j et 30j
+    # avec l'ancienne configuration). Cible : ramener l'écart < 30%.
+    max_depth         = 7,     # profondeur max : limite la complexité
+    min_samples_leaf  = 5,     # min. observations par feuille : évite le surfit
     min_samples_split = 5,     # min. observations pour diviser un nœud
     max_features      = "sqrt",# sous-ensemble aléatoire de features par nœud
     random_state      = 42,    # reproductibilité
     n_jobs            = -1,    # utilise tous les cœurs disponibles
 )
 
-# Taille du jeu de test : 12 semaines (≈ 3 mois)
-N_SEMAINES_TEST = 12
+# B5 : taille du test adaptative — constantes centralisées dans config.py
+# Raison : sur un petit historique (ex : 15 semaines au total), un N fixe de 12
+# laisserait seulement 3 semaines en train → modèle inutilisable.
+from config import N_SEMAINES_TEST_CIBLE, RATIO_TEST_MAX, N_TRAIN_MIN
 
 # Horizons de prédiction
 HORIZONS = {
     "7j" : "target_conso_7j",
     "14j": "target_conso_14j",
-    "21j": "target_conso_21j",
+    "30j": "target_conso_30j",
 }
 
 # ── Utilitaires ───────────────────────────────────────────────────
@@ -90,7 +95,7 @@ for chemin in [os.path.join(OUT, "features.csv"),
     if not os.path.exists(chemin):
         raise FileNotFoundError(
             f"{os.path.basename(chemin)} introuvable.\n"
-            f"  → Lancez d'abord : python 02_feature_engineering.py"
+            f"  → Lancez d'abord : python feature_engineering.py"
         )
 
 df = pd.read_csv(
@@ -110,7 +115,17 @@ info(f"Période couverte  :  {df['debut_semaine'].min().date()}  →  "
 # Split temporel strict
 # IMPORTANT : on sépare par date, jamais aléatoirement.
 # Entraîner sur le futur et tester sur le passé serait une fuite de données.
-date_coupure = df["debut_semaine"].max() - pd.Timedelta(weeks=N_SEMAINES_TEST)
+#
+# P2 : taille de test adaptative — on borne par 20 % du total disponible.
+n_semaines_totales = df["debut_semaine"].nunique()
+n_semaines_test    = max(1, min(
+    N_SEMAINES_TEST_CIBLE,
+    int(n_semaines_totales * RATIO_TEST_MAX)
+))
+info(f"Taille test calculée : {n_semaines_test} semaines "
+     f"(sur {n_semaines_totales} disponibles)")
+
+date_coupure = df["debut_semaine"].max() - pd.Timedelta(weeks=n_semaines_test)
 df_train     = df[df["debut_semaine"] <= date_coupure].copy()
 df_test      = df[df["debut_semaine"] >  date_coupure].copy()
 
@@ -124,10 +139,16 @@ log(f"  │  Test   :  {df_test['debut_semaine'].min().date()}   →  "
     f"{df_test['debut_semaine'].max().date()}   ({len(df_test):>4} lignes)  │")
 log("  └" + "─"*60 + "┘")
 
-if len(df_train) < 20:
+if len(df_train) < N_TRAIN_MIN:
     raise ValueError(
-        f"Données insuffisantes pour l'entraînement ({len(df_train)} lignes).\n"
-        f"  Vérifiez l'historique dans budget_history.json."
+        f"Données d'entraînement insuffisantes : {len(df_train)} lignes "
+        f"(minimum requis : {N_TRAIN_MIN}).\n"
+        f"  Vérifiez que budget_history couvre au moins "
+        f"{N_TRAIN_MIN + n_semaines_test} semaines au total."
+    )
+if len(df_test) == 0:
+    raise ValueError(
+        "Jeu de test vide après le split. Augmentez la période d'historique."
     )
 
 X_train = np.nan_to_num(df_train[FEATURE_COLS].values, nan=0.0)
@@ -224,5 +245,5 @@ ok("training_report.txt   →  rapport complet d'entraînement")
 
 log()
 log("══════════════════════════════════════════════════════════════════")
-log("  ENTRAÎNEMENT TERMINÉ  —  lancer ensuite : python 04_evaluate.py")
+log("  ENTRAÎNEMENT TERMINÉ  —  lancer ensuite : python evaluate.py")
 log("══════════════════════════════════════════════════════════════════")

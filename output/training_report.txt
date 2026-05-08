@@ -2,14 +2,15 @@
 ┌────────────────────────────────────────────────────────────────┐
 │  ÉTAPE 1  —  CHARGEMENT ET SPLIT TEMPOREL                      │
 └────────────────────────────────────────────────────────────────┘
-  ·  Données chargées  :  504 lignes  |  5 groupes  |  23 features
-  ·  Période couverte  :  2023-01-02  →  2024-12-09
+  ·  Données chargées  :  850 lignes  |  5 groupes  |  10 features
+  ·  Période couverte  :  2022-12-26  →  2026-03-23
+  ·  Taille test calculée : 12 semaines (sur 170 disponibles)
 
   ┌────────────────────────────────────────────────────────────┐
   │  SPLIT TEMPOREL                                            │
   ├────────────────────────────────────────────────────────────┤
-  │  Train  :  2023-01-02  →  2024-09-16   ( 447 lignes)  │
-  │  Test   :  2024-09-23   →  2024-12-09   (  57 lignes)  │
+  │  Train  :  2022-12-26  →  2025-12-29   ( 790 lignes)  │
+  │  Test   :  2026-01-05   →  2026-03-23   (  60 lignes)  │
   └────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────────────────────────────────────────┐
@@ -21,16 +22,16 @@
   ├────────────────────────────────────────────────────────────┤
   │                         MAE            RMSE      MAPE
   ├────────────────────────────────────────────────────────────┤
-  │  Train       MAE=  225.69 cr   RMSE=  349.94 cr   MAPE=  43.1%
-  │  Test        MAE=  216.98 cr   RMSE=  284.15 cr   MAPE=  54.7%
+  │  Train       MAE=   92.13 cr   RMSE=  183.72 cr   MAPE=  21.1%
+  │  Test        MAE=   89.89 cr   RMSE=  149.71 cr   MAPE=  20.4%
   └────────────────────────────────────────────────────────────┘
 
   Top 5 features les plus influentes (horizon 7j) :
-    1.  [SAISON  ]  saison_multiplicateur                       0.0961  ███████
-    2.  [CAMPAGNE]  campagne_contacts_moy_21j                   0.0924  ███████
-    3.  [BUDGET  ]  budget_quota_verrouillee                    0.0770  ██████
-    4.  [CAMPAGNE]  campagne_cout_moyen_21j                     0.0715  █████
-    5.  [TENDANCE]  tendance_volatilite                         0.0683  █████
+    1.  [CONSO   ]  conso_semaine_1                             0.2724  █████████████████████
+    2.  [SAISON  ]  saison_conso_historique_semaine             0.2576  ████████████████████
+    3.  [CONSO   ]  conso_moyenne_4sem                          0.2462  ███████████████████
+    4.  [CAMPAGNE]  campagne_nb_30j                             0.0927  ███████
+    5.  [BUDGET  ]  budget_quota_libre                          0.0697  █████
   ✓  model_rf_7j.pkl  →  modèle sauvegardé
 
   ┌────────────────────────────────────────────────────────────┐
@@ -38,34 +39,34 @@
   ├────────────────────────────────────────────────────────────┤
   │                         MAE            RMSE      MAPE
   ├────────────────────────────────────────────────────────────┤
-  │  Train       MAE=  353.59 cr   RMSE=  570.19 cr   MAPE=  52.0%
-  │  Test        MAE=  329.99 cr   RMSE=  471.87 cr   MAPE=  69.1%
+  │  Train       MAE=  176.03 cr   RMSE=  345.83 cr   MAPE=  19.6%
+  │  Test        MAE=  201.13 cr   RMSE=  324.74 cr   MAPE=  20.6%
   └────────────────────────────────────────────────────────────┘
 
   Top 5 features les plus influentes (horizon 14j) :
-    1.  [BUDGET  ]  budget_quota_verrouillee                    0.1186  █████████
-    2.  [CAMPAGNE]  campagne_contacts_moy_21j                   0.0925  ███████
-    3.  [SAISON  ]  saison_multiplicateur                       0.0842  ██████
-    4.  [CAMPAGNE]  campagne_cout_moyen_21j                     0.0699  █████
-    5.  [BUDGET  ]  budget_quota_libre                          0.0653  █████
+    1.  [CONSO   ]  conso_semaine_1                             0.2802  ██████████████████████
+    2.  [SAISON  ]  saison_conso_historique_semaine             0.2537  ████████████████████
+    3.  [CONSO   ]  conso_moyenne_4sem                          0.2408  ███████████████████
+    4.  [CAMPAGNE]  campagne_nb_30j                             0.0970  ███████
+    5.  [BUDGET  ]  budget_quota_libre                          0.0699  █████
   ✓  model_rf_14j.pkl  →  modèle sauvegardé
 
   ┌────────────────────────────────────────────────────────────┐
-  │  Horizon : 21j  —  'target_conso_21j'                              │
+  │  Horizon : 30j  —  'target_conso_30j'                              │
   ├────────────────────────────────────────────────────────────┤
   │                         MAE            RMSE      MAPE
   ├────────────────────────────────────────────────────────────┤
-  │  Train       MAE=  457.97 cr   RMSE=  744.66 cr   MAPE=  50.7%
-  │  Test        MAE=  474.70 cr   RMSE=  642.57 cr   MAPE=  63.0%
+  │  Train       MAE=  335.08 cr   RMSE=  667.13 cr   MAPE=  19.0%
+  │  Test        MAE=  428.69 cr   RMSE=  718.84 cr   MAPE=  20.2%
   └────────────────────────────────────────────────────────────┘
 
-  Top 5 features les plus influentes (horizon 21j) :
-    1.  [BUDGET  ]  budget_quota_verrouillee                    0.1356  ██████████
-    2.  [CAMPAGNE]  campagne_contacts_moy_21j                   0.0925  ███████
-    3.  [BUDGET  ]  budget_quota_libre                          0.0871  ██████
-    4.  [BUDGET  ]  budget_quota_total                          0.0826  ██████
-    5.  [CAMPAGNE]  campagne_cout_moyen_21j                     0.0645  █████
-  ✓  model_rf_21j.pkl  →  modèle sauvegardé
+  Top 5 features les plus influentes (horizon 30j) :
+    1.  [CONSO   ]  conso_semaine_1                             0.2834  ██████████████████████
+    2.  [SAISON  ]  saison_conso_historique_semaine             0.2501  ████████████████████
+    3.  [CONSO   ]  conso_moyenne_4sem                          0.2367  ██████████████████
+    4.  [CAMPAGNE]  campagne_nb_30j                             0.0986  ███████
+    5.  [BUDGET  ]  budget_quota_libre                          0.0798  ██████
+  ✓  model_rf_30j.pkl  →  modèle sauvegardé
 
 ┌────────────────────────────────────────────────────────────────┐
 │  ÉTAPE 3  —  RÉSUMÉ DES PERFORMANCES                           │
@@ -78,9 +79,9 @@
   │ Horizon  │   Train              │   Test               │
   │          │   MAE      MAPE      │   MAE      MAPE      │
   ├──────────┼──────────────────────┼──────────────────────┤
-  │  7j      │   225.69 cr    43.1%  │   216.98 cr    54.7%  │
-  │  14j     │   353.59 cr    52.0%  │   329.99 cr    69.1%  │
-  │  21j     │   457.97 cr    50.7%  │   474.70 cr    63.0%  │
+  │  7j      │    92.13 cr    21.1%  │    89.89 cr    20.4%  │
+  │  14j     │   176.03 cr    19.6%  │   201.13 cr    20.6%  │
+  │  30j     │   335.08 cr    19.0%  │   428.69 cr    20.2%  │
   └──────────┴──────────────────────┴──────────────────────┘
 
   Lecture : MAE = erreur moyenne en crédits

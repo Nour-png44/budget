@@ -21,14 +21,14 @@
 ║            output/feature_cols.json                              ║
 ║            output/model_rf_7j.pkl                                ║
 ║            output/model_rf_14j.pkl                               ║
-║            output/model_rf_21j.pkl                               ║
+║            output/model_rf_30j.pkl                               ║
 ║                                                                  ║
 ║  SORTIE  → affichage console (tous les groupes ou un seul)       ║
 ║            output/predictions_tous_groupes.json  (si --save)     ║
 ║            output/prediction_groupe{id}.json     (si --save)     ║
 ║                                                                  ║
 ║  USAGE                                                           ║
-║    Tous les groupes, horizon 21j (défaut) :                      ║
+║    Tous les groupes, horizon 30j (défaut) :                      ║
 ║      python 05_predict.py                                        ║
 ║                                                                  ║
 ║    Tous les groupes, horizon 7j :                                ║
@@ -38,37 +38,26 @@
 ║      python 05_predict.py --groupe_id 2 --horizon 14             ║
 ║                                                                  ║
 ║    Avec sauvegarde JSON :                                        ║
-║      python 05_predict.py --horizon 21 --save                    ║
+║      python 05_predict.py --horizon 30 --save                    ║
 ╚══════════════════════════════════════════════════════════════════╝
 """
 
 import os, sys, json, argparse, warnings
+from datetime import date, timedelta
 import joblib
 import numpy  as np
 import pandas as pd
+from events_calendar import get_prochain_evenement, get_evenement_pour_date
+# B5 : seuils centralisés dans config.py (source unique de vérité)
+from config import (
+    SEUIL_SAFE, SEUIL_CRITIQUE, MARGE_SECURITE,
+    SEUIL_TENDANCE, ALPHA_PRUDENT,
+)
 warnings.filterwarnings("ignore")
 
 # ── Chemins ──────────────────────────────────────────────────────
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT  = os.path.join(BASE, "output")
-
-# ── Seuils de classification du risque ───────────────────────────
-# Ces valeurs peuvent être ajustées selon la politique de l'organisation.
-SEUIL_SAFE     = 0.30   # quota_restant / quota_total > 30%  →  SAFE
-SEUIL_CRITIQUE = 0.05   # quota_restant / quota_total ≤ 5%   →  CRITIQUE
-                         # entre 5% et 30%                    →  DANGER
-
-# Marge de sécurité ajoutée dans le calcul du montant A recommandé
-# Ex : 15% → on conseille d'ajouter 15% de plus que le strict nécessaire.
-MARGE_SECURITE = 0.15
-
-# Seuil de variation pour déclarer une "hausse" ou "baisse" de tendance
-SEUIL_TENDANCE = 0.20   # variation > 20% de la moyenne → hausse/baisse
-
-# ── Calendrier des événements ─────────────────────────────────────
-SEMAINES_RAMADAN   = {2024: list(range(13,17)), 2025: list(range(12,16))}
-SEMAINES_AID       = {2024: [16,17,25,26],      2025: [15,16,14,15]}
-SEMAINES_REVEILLON = [51, 52, 1]
 
 # ── Icônes d'affichage ────────────────────────────────────────────
 ICONE_RISQUE   = {"SAFE": "✅  SAFE", "DANGER": "⚠️   DANGER", "CRITIQUE": "🔴  CRITIQUE"}
@@ -87,16 +76,16 @@ def charger_ressources():
         return _cache
 
     fichiers_requis = {
-        "features.csv"         : "02_feature_engineering.py",
-        "feature_cols.json"    : "02_feature_engineering.py",
-        "clean_groupes.json"   : "01_load_and_explore.py",
+        "features.csv"         : "feature_engineering.py",
+        "feature_cols.json"    : "feature_engineering.py",
+        "clean_groupes.json"   : "load and explore.py",
     }
     for fichier, script in fichiers_requis.items():
         chemin = os.path.join(OUT, fichier)
         if not os.path.exists(chemin):
             raise FileNotFoundError(
                 f"{fichier} introuvable.\n"
-                f"  → Lancez d'abord : python {script}"
+                f"  → Lancez d'abord : python '{script}'"
             )
 
     _cache["df_features"] = pd.read_csv(
@@ -108,9 +97,17 @@ def charger_ressources():
         os.path.join(OUT, "clean_groupes.json"), orient="records"
     )
 
-    # Chargement des 3 modèles (7j, 14j, 21j)
+    # Calendrier : optionnel (dégrade gracieusement si absent)
+    chemin_cal = os.path.join(OUT, "events_calendar.json")
+    if os.path.exists(chemin_cal):
+        with open(chemin_cal, encoding="utf-8") as f:
+            _cache["calendrier"] = json.load(f)
+    else:
+        _cache["calendrier"] = None
+
+    # Chargement des 3 modèles (7j, 14j, 30j)
     modeles = {}
-    for h in ["7j", "14j", "21j"]:
+    for h in ["7j", "14j", "30j"]:
         chemin_model = os.path.join(OUT, f"model_rf_{h}.pkl")
         if os.path.exists(chemin_model):
             modeles[h] = joblib.load(chemin_model)
@@ -118,7 +115,7 @@ def charger_ressources():
     if not modeles:
         raise FileNotFoundError(
             "Aucun modèle trouvé dans output/.\n"
-            "  → Lancez d'abord : python 03_train_model.py"
+            "  → Lancez d'abord : python train_models.py"
         )
     _cache["modeles"] = modeles
     return _cache
@@ -162,45 +159,71 @@ def classifier_risque(budget_restant, quota_total):
 
 def calculer_montant_A(conso_prevue, quota_free, quota_total):
     """
-    Calcule le montant recommandé à ajouter au groupe.
+    Retourne deux montants complémentaires pour cohérence avec le niveau
+    de risque :
 
-    Formule :
-      A = max(0, consommation_prévue − quota_libre + marge_sécurité)
+      A_minimum     : de quoi SURVIVRE l'horizon + marge 15% du quota.
+                      Si 0  → le groupe tient sans recharge.
 
-    La marge de sécurité évite que le groupe retombe à 0 immédiatement
-    après la recharge.
+      A_recommande  : de quoi rester au-dessus du seuil SAFE (30%) après
+                      consommation prévue. C'est le montant à ajouter
+                      pour SORTIR de la zone DANGER/CRITIQUE.
+
+    Les deux peuvent diverger quand le groupe survit (A_min = 0) mais
+    termine le cycle avec un ratio < SEUIL_SAFE (DANGER).
     """
-    marge = quota_total * MARGE_SECURITE
-    A     = max(0.0, conso_prevue - quota_free + marge)
-    return round(A, 2), round(marge, 2)
+    marge_survie = quota_total * MARGE_SECURITE
+    A_min        = max(0.0, conso_prevue - quota_free + marge_survie)
+
+    # A_recommande : ramener le restant à SEUIL_SAFE * quota_total
+    cible_safe   = quota_total * SEUIL_SAFE
+    A_reco       = max(0.0, conso_prevue - quota_free + cible_safe)
+
+    return round(A_min, 2), round(A_reco, 2), round(marge_survie, 2)
 
 def calculer_tendance(dernière_ligne, conso_moyenne_4sem):
     """
     Évalue si la consommation récente est en hausse, stable ou baisse
-    en comparant la variation absolue à la moyenne de référence.
+    en comparant conso_semaine_1 à la moyenne 4 semaines.
+    B3 : tendance_diff_1sem n'est plus exposé dans les 10 features → on
+         reconstruit le delta depuis les features retenues.
     """
-    diff   = float(dernière_ligne.get("tendance_diff_1sem", 0))
-    seuil  = conso_moyenne_4sem * SEUIL_TENDANCE if conso_moyenne_4sem > 0 else 1.0
+    conso_s1 = float(dernière_ligne.get("conso_semaine_1", 0))
+    diff     = conso_s1 - conso_moyenne_4sem
+    seuil    = conso_moyenne_4sem * SEUIL_TENDANCE if conso_moyenne_4sem > 0 else 1.0
     if diff > seuil:
         return "hausse", round(diff, 2)
     if diff < -seuil:
         return "baisse", round(diff, 2)
     return "stable", round(diff, 2)
 
-def détecter_événements(date_début, horizon_jours):
+def détecter_événements(date_début, horizon_jours, calendrier=None, groupe_id=None):
     """
-    Vérifie si un événement saisonnier (Ramadan, Aïd, Réveillon)
-    tombe dans la fenêtre de l'horizon demandé.
+    B2 : délègue à events_calendar (source unique de vérité, calendrier
+         glissant). Pas de hardcoding d'années.
+
+    BUG-FIX : on transmet groupe_id pour que les anniversaires spécifiques
+    à chaque groupe soient bien pris en compte. Sans ça, tous les groupes
+    voyaient exactement les mêmes événements (uniquement les communs :
+    Ramadan, Aïd, Réveillon, Fête nationale).
     """
-    événements = []
-    for d in pd.date_range(date_début, periods=horizon_jours, freq="D"):
-        iso = d.isocalendar()
-        yr, sem = int(iso[0]), int(iso[1])
-        if sem in SEMAINES_RAMADAN.get(yr, []):   événements.append("Ramadan")
-        if sem in SEMAINES_AID.get(yr, []):        événements.append("Aïd")
-        if sem in SEMAINES_REVEILLON:              événements.append("Réveillon")
-    résultat = list(dict.fromkeys(événements))   # dédoublonner sans changer l'ordre
-    return résultat if résultat else ["Aucun"]
+    if calendrier is None:
+        return ["Aucun"]
+    if isinstance(date_début, pd.Timestamp):
+        d0 = date_début.date()
+    elif isinstance(date_début, date):
+        d0 = date_début
+    else:
+        d0 = pd.Timestamp(date_début).date()
+    noms = []
+    for delta in range(horizon_jours):
+        evt = get_evenement_pour_date(
+            calendrier, d0 + timedelta(days=delta), groupe_id=groupe_id
+        )
+        if evt["nom"] != "normal":
+            noms.append(evt["nom"])
+    noms = list(dict.fromkeys(noms))
+    return noms if noms else ["Aucun"]
 
 def estimer_jours_avant_zero(quota_libre, conso_moyenne_4sem, conso_prevue, horizon):
     """
@@ -230,7 +253,7 @@ def predire(groupe_id: int, horizon: int, verbose: bool = True) -> dict:
     Paramètres
     ──────────
     groupe_id  :  identifiant du groupe (colonne 'id' dans la table Groupe)
-    horizon    :  7, 14 ou 21 (jours)
+    horizon    :  7, 14 ou 30 (jours)
     verbose    :  True pour afficher le rapport formaté en console
 
     Retour
@@ -239,11 +262,11 @@ def predire(groupe_id: int, horizon: int, verbose: bool = True) -> dict:
     """
 
     # ── Validation ────────────────────────────────────────────
-    correspondance_horizon = {7: "7j", 14: "14j", 21: "21j"}
+    correspondance_horizon = {7: "7j", 14: "14j", 30: "30j"}
     if horizon not in correspondance_horizon:
         raise ValueError(
             f"Horizon invalide : {horizon}.\n"
-            f"  Valeurs acceptées : 7, 14 ou 21 (jours)"
+            f"  Valeurs acceptées : 7, 14 ou 30 (jours)"
         )
     clé_horizon = correspondance_horizon[horizon]
 
@@ -257,7 +280,7 @@ def predire(groupe_id: int, horizon: int, verbose: bool = True) -> dict:
     if clé_horizon not in modeles:
         raise ValueError(
             f"Le modèle pour l'horizon {clé_horizon} est absent.\n"
-            f"  → Relancez : python 03_train_model.py"
+            f"  → Relancez : python train_models.py"
         )
 
     # ── Données du groupe ─────────────────────────────────────
@@ -269,21 +292,24 @@ def predire(groupe_id: int, horizon: int, verbose: bool = True) -> dict:
     nom_groupe   = str(g["name"])
     quota_total  = int(g["quota"])
     quota_verrou = int(g.get("quotaLoked", 0))
-    quota_libre  = int(g.get("quotaFree", quota_total - quota_verrou))
-
-    # Vérification de cohérence (sécurité)
-    quota_libre = quota_total - quota_verrou   # recalcul défensif
+    # P4 : quotaFree peut être incohérent en base → on recalcule toujours
+    quota_libre  = quota_total - quota_verrou
 
     # ── Vecteur d'entrée du modèle ────────────────────────────
     X, dernière_ligne = obtenir_vecteur_features(df_features, feature_cols, groupe_id)
 
     # ── Prédiction ────────────────────────────────────────────
-    conso_prevue = round(max(0.0, float(modeles[clé_horizon].predict(X)[0])), 2)
+    modele = modeles[clé_horizon]
+    preds_par_arbre = np.array([t.predict(X)[0] for t in modele.estimators_])
+    conso_prevue    = round(max(0.0, float(preds_par_arbre.mean())), 2)
+    # Borne haute prudente : sert à la classification du risque et au calcul
+    # du montant A recommandé. Plus elle est élevée, plus on tend vers CRITIQUE.
+    conso_prudente  = round(max(0.0, float(preds_par_arbre.mean() + ALPHA_PRUDENT * preds_par_arbre.std())), 2)
 
     # ── Calculs métier ────────────────────────────────────────
     budget_restant  = round(quota_libre - conso_prevue, 2)
-    niveau_risque   = classifier_risque(budget_restant, quota_total)
-    montant_A, marge = calculer_montant_A(conso_prevue, quota_libre, quota_total)
+    niveau_risque   = classifier_risque(quota_libre - conso_prudente, quota_total)
+    A_min, A_reco, marge = calculer_montant_A(conso_prudente, quota_libre, quota_total)
 
     conso_moy_4sem  = float(dernière_ligne.get("conso_moyenne_4sem", conso_prevue/horizon*7))
     jours_hist, jours_pred = estimer_jours_avant_zero(
@@ -292,7 +318,9 @@ def predire(groupe_id: int, horizon: int, verbose: bool = True) -> dict:
 
     quota_épuisé    = budget_restant <= 0
     tendance_label, tendance_val = calculer_tendance(dernière_ligne, conso_moy_4sem)
-    événements      = détecter_événements(pd.Timestamp.now(), horizon)
+    événements      = détecter_événements(
+        pd.Timestamp.now(), horizon, res.get("calendrier"), groupe_id=groupe_id
+    )
 
     # ── Résultat structuré ────────────────────────────────────
     résultat = {
@@ -312,7 +340,8 @@ def predire(groupe_id: int, horizon: int, verbose: bool = True) -> dict:
 
         # Sortie métier principale
         "niveau_risque"              : niveau_risque,
-        "montant_A_a_ajouter"        : montant_A,
+        "montant_A_minimum"          : A_min,    # survivre l'horizon + marge 15%
+        "montant_A_recommande"       : A_reco,   # rester au-dessus du seuil SAFE (30%)
         "marge_securite_incluse"     : marge,
 
         # Indicateurs temporels
@@ -341,31 +370,38 @@ def predire(groupe_id: int, horizon: int, verbose: bool = True) -> dict:
         print(f"║  quota_total               : {quota_total:>10} crédits{'':<12}║")
         print(f"║  quota_verrouillé          : {quota_verrou:>10} crédits  (campagnes en cours)║")
         print(f"║  quota_libre               : {quota_libre:>10} crédits  (disponible)    ║")
+        # B8 : on affiche EXPLICITEMENT les deux estimations pour que
+        # l'utilisateur comprenne pourquoi un risque CRITIQUE peut apparaître
+        # alors que le "budget restant prévu" semble positif.
+        budget_restant_prudent = round(quota_libre - conso_prudente, 2)
         print("╠" + "═"*56 + "╣")
         print(f"║  PRÉDICTION  (Random Forest){'':<28}║")
         print(f"║  ──────────────────────────────────────────────────  ║")
-        print(f"║  Consommation prévue        : {conso_prevue:>8.1f} crédits{'':<14}║")
-        print(f"║  Budget restant prédit      : {budget_restant:>8.1f} crédits{'':<14}║")
+        print(f"║  Consommation prévue (moy.) : {conso_prevue:>8.1f} crédits{'':<14}║")
+        print(f"║  Borne haute (80% scénarios): {conso_prudente:>8.1f} crédits{'':<14}║")
+        print(f"║  Budget restant (prévu)     : {budget_restant:>8.1f} crédits{'':<14}║")
+        print(f"║  Budget restant (prudent)   : {budget_restant_prudent:>8.1f} crédits{'':<14}║")
         print("╠" + "═"*56 + "╣")
         print(f"║  RÉSULTAT MÉTIER{'':<40}║")
         print(f"║  ──────────────────────────────────────────────────  ║")
         print(f"║  Niveau de risque           :  {ICONE_RISQUE[niveau_risque]:<25}║")
-        print(f"║  Montant A à ajouter        : {montant_A:>8.1f} crédits{'':<14}║")
-        print(f"║  (marge sécurité incluse    : {marge:>8.1f} crédits){'':<12}║")
+        print(f"║  (basé sur la borne prudente, pas sur la moyenne){'':<5}║")
+        print(f"║  A minimum (survivre {horizon}j)   : {A_min:>8.1f} crédits{'':<14}║")
+        print(f"║  A recommandé (rester SAFE) : {A_reco:>8.1f} crédits{'':<14}║")
+        #print(f"║  (marge sécurité incluse    : {marge:>8.1f} crédits){'':<12}║")#
         print("╠" + "═"*56 + "╣")
         print(f"║  INDICATEURS TEMPORELS{'':<34}║")
         print(f"║  ──────────────────────────────────────────────────  ║")
         if quota_épuisé:
             print(f"║  ⚠  Quota déjà épuisé — recharge urgente requise{'':<5}║")
         else:
-            print(f"║  Jours avant quota 0 (hist.) : ~{jours_hist:<5.0f} jours{'':<17}║")
             print(f"║  Jours avant quota 0 (prédit): ~{jours_pred:<5.0f} jours{'':<17}║")
             print(f"║  Semaines avant quota 0      : ~{jours_hist/7:<5.1f} semaines{'':<14}║")
         print("╠" + "═"*56 + "╣")
         print(f"║  CONTEXTE{'':<47}║")
         print(f"║  ──────────────────────────────────────────────────  ║")
         print(f"║  Tendance récente           :  {ICONE_TENDANCE[tendance_label]:<25}║")
-        print(f"║  Événements dans l'horizon  :  {', '.join(événements):<25}║")
+        #print(f"║  Événements dans l'horizon  :  {', '.join(événements):<25}║")#
         print("╚" + "═"*56 + "╝")
         print()
 
@@ -380,19 +416,20 @@ def afficher_synthese(liste_résultats):
     ICONE = {"SAFE":"✅","DANGER":"⚠️ ","CRITIQUE":"🔴"}
 
     print()
-    print("╔" + "═"*74 + "╗")
-    print(f"║  {'SYNTHÈSE — TOUS LES GROUPES':<72}║")
-    print("╠" + "═"*22 + "╦" + "═"*12 + "╦" + "═"*15 + "╦" + "═"*15 + "╦" + "═"*7 + "╣")
-    print(f"║  {'Groupe':<20}  ║ {'Risque':<10} ║ {'Conso prévue':>13} ║ {'Montant A':>13} ║ {'J→0':>5} ║")
-    print("╠" + "═"*22 + "╬" + "═"*12 + "╬" + "═"*15 + "╬" + "═"*15 + "╬" + "═"*7 + "╣")
+    print("╔" + "═"*88 + "╗")
+    print(f"║  {'SYNTHÈSE — TOUS LES GROUPES':<86}║")
+    print("╠" + "═"*22 + "╦" + "═"*12 + "╦" + "═"*15 + "╦" + "═"*15 + "╦" + "═"*15 + "╦" + "═"*7 + "╣")
+    print(f"║  {'Groupe':<20}  ║ {'Risque':<10} ║ {'Conso prévue':>13} ║ {'A minimum':>13} ║ {'A recommandé':>13} ║ {'J→0':>5} ║")
+    print("╠" + "═"*22 + "╬" + "═"*12 + "╬" + "═"*15 + "╬" + "═"*15 + "╬" + "═"*15 + "╬" + "═"*7 + "╣")
     for r in liste_résultats:
         ic  = ICONE.get(r["niveau_risque"], "")
         j0  = f"~{r['jours_avant_zero_historique']:.0f}"
         print(f"║  {r['groupe_nom']:<20}  ║ {ic} {r['niveau_risque']:<8} "
               f"║ {r['consommation_prevue_credits']:>11.1f} cr "
-              f"║ {r['montant_A_a_ajouter']:>11.1f} cr "
+              f"║ {r['montant_A_minimum']:>11.1f} cr "
+              f"║ {r['montant_A_recommande']:>11.1f} cr "
               f"║ {j0:>5} ║")
-    print("╚" + "═"*22 + "╩" + "═"*12 + "╩" + "═"*15 + "╩" + "═"*15 + "╩" + "═"*7 + "╝")
+    print("╚" + "═"*22 + "╩" + "═"*12 + "╩" + "═"*15 + "╩" + "═"*15 + "╩" + "═"*15 + "╩" + "═"*7 + "╝")
     print()
 
 # ════════════════════════════════════════════════════════════════
@@ -411,8 +448,8 @@ if __name__ == "__main__":
              "Si non précisé : prédit pour TOUS les groupes actifs."
     )
     parser.add_argument(
-        "--horizon", type=int, default=21, choices=[7, 14, 21],
-        help="Horizon de prédiction en jours (défaut : 21)"
+        "--horizon", type=int, default=30, choices=[7, 14, 30],
+        help="Horizon de prédiction en jours (défaut : 30)"
     )
     parser.add_argument(
         "--save", action="store_true",

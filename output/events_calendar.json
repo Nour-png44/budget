@@ -1,37 +1,7 @@
 {
   "annee_debut": 2023,
-  "annee_fin": 2026,
+  "annee_fin": 2028,
   "islamiques": [
-    {
-      "nom": "Ramadan",
-      "type": "islamique",
-      "annee": 2023,
-      "date_debut": "2023-03-23",
-      "date_fin": "2023-04-20",
-      "duree_jours": 29,
-      "multiplicateur": 2.0,
-      "description": "Approximatif (hijridate absent)"
-    },
-    {
-      "nom": "Aïd el-Fitr",
-      "type": "islamique",
-      "annee": 2023,
-      "date_debut": "2023-04-21",
-      "date_fin": "2023-04-23",
-      "duree_jours": 3,
-      "multiplicateur": 2.0,
-      "description": "Approximatif (hijridate absent)"
-    },
-    {
-      "nom": "Aïd el-Adha",
-      "type": "islamique",
-      "annee": 2023,
-      "date_debut": "2023-06-27",
-      "date_fin": "2023-06-29",
-      "duree_jours": 3,
-      "multiplicateur": 2.0,
-      "description": "Approximatif (hijridate absent)"
-    },
     {
       "nom": "Ramadan",
       "type": "islamique",
@@ -39,8 +9,8 @@
       "date_debut": "2024-03-11",
       "date_fin": "2024-04-09",
       "duree_jours": 30,
-      "multiplicateur": 2.0,
-      "description": "Approximatif (hijridate absent)"
+      "multiplicateur": 1.8,
+      "description": "Mois sacré (approx)"
     },
     {
       "nom": "Aïd el-Fitr",
@@ -49,8 +19,8 @@
       "date_debut": "2024-04-10",
       "date_fin": "2024-04-12",
       "duree_jours": 3,
-      "multiplicateur": 2.0,
-      "description": "Approximatif (hijridate absent)"
+      "multiplicateur": 2.2,
+      "description": "Rupture du jeûne (approx)"
     },
     {
       "nom": "Aïd el-Adha",
@@ -60,37 +30,7 @@
       "date_fin": "2024-06-18",
       "duree_jours": 3,
       "multiplicateur": 2.0,
-      "description": "Approximatif (hijridate absent)"
-    },
-    {
-      "nom": "Ramadan",
-      "type": "islamique",
-      "annee": 2025,
-      "date_debut": "2025-03-01",
-      "date_fin": "2025-03-29",
-      "duree_jours": 29,
-      "multiplicateur": 2.0,
-      "description": "Approximatif (hijridate absent)"
-    },
-    {
-      "nom": "Aïd el-Fitr",
-      "type": "islamique",
-      "annee": 2025,
-      "date_debut": "2025-03-30",
-      "date_fin": "2025-04-01",
-      "duree_jours": 3,
-      "multiplicateur": 2.0,
-      "description": "Approximatif (hijridate absent)"
-    },
-    {
-      "nom": "Aïd el-Adha",
-      "type": "islamique",
-      "annee": 2025,
-      "date_debut": "2025-06-06",
-      "date_fin": "2025-06-08",
-      "duree_jours": 3,
-      "multiplicateur": 2.0,
-      "description": "Approximatif (hijridate absent)"
+      "description": "Fête du sacrifice (approx)"
     }
   ],
   "fixes_gregoriens": [
@@ -102,7 +42,7 @@
       "date_fin": "2024-01-02",
       "duree_jours": 10,
       "multiplicateur": 1.5,
-      "description": "Fêtes de fin d'année — pic de SMS vœux"
+      "description": "Fêtes de fin d'année"
     },
     {
       "nom": "Rentrée scolaire",
@@ -112,7 +52,7 @@
       "date_fin": "2023-09-07",
       "duree_jours": 7,
       "multiplicateur": 1.3,
-      "description": "Rentrée — pic campagnes promotionnelles"
+      "description": "Rentrée — campagnes promo"
     },
     {
       "nom": "Fête nationale tunisienne",
@@ -132,7 +72,7 @@
       "date_fin": "2025-01-02",
       "duree_jours": 10,
       "multiplicateur": 1.5,
-      "description": "Fêtes de fin d'année — pic de SMS vœux"
+      "description": "Fêtes de fin d'année"
     },
     {
       "nom": "Rentrée scolaire",
@@ -142,7 +82,7 @@
       "date_fin": "2024-09-07",
       "duree_jours": 7,
       "multiplicateur": 1.3,
-      "description": "Rentrée — pic campagnes promotionnelles"
+      "description": "Rentrée — campagnes promo"
     },
     {
       "nom": "Fête nationale tunisienne",
@@ -162,7 +102,7 @@
       "date_fin": "2026-01-02",
       "duree_jours": 10,
       "multiplicateur": 1.5,
-      "description": "Fêtes de fin d'année — pic de SMS vœux"
+      "description": "Fêtes de fin d'année"
     },
     {
       "nom": "Rentrée scolaire",
@@ -172,7 +112,7 @@
       "date_fin": "2025-09-07",
       "duree_jours": 7,
       "multiplicateur": 1.3,
-      "description": "Rentrée — pic campagnes promotionnelles"
+      "description": "Rentrée — campagnes promo"
     },
     {
       "nom": "Fête nationale tunisienne",
@@ -192,7 +132,7 @@
       "date_fin": "2027-01-02",
       "duree_jours": 10,
       "multiplicateur": 1.5,
-      "description": "Fêtes de fin d'année — pic de SMS vœux"
+      "description": "Fêtes de fin d'année"
     },
     {
       "nom": "Rentrée scolaire",
@@ -202,7 +142,7 @@
       "date_fin": "2026-09-07",
       "duree_jours": 7,
       "multiplicateur": 1.3,
-      "description": "Rentrée — pic campagnes promotionnelles"
+      "description": "Rentrée — campagnes promo"
     },
     {
       "nom": "Fête nationale tunisienne",
@@ -213,128 +153,388 @@
       "duree_jours": 2,
       "multiplicateur": 1.4,
       "description": "Fête de l'indépendance"
+    },
+    {
+      "nom": "Réveillon / Nouvel An",
+      "type": "fixe_gregorien",
+      "annee": 2027,
+      "date_debut": "2027-12-24",
+      "date_fin": "2028-01-02",
+      "duree_jours": 10,
+      "multiplicateur": 1.5,
+      "description": "Fêtes de fin d'année"
+    },
+    {
+      "nom": "Rentrée scolaire",
+      "type": "fixe_gregorien",
+      "annee": 2027,
+      "date_debut": "2027-09-01",
+      "date_fin": "2027-09-07",
+      "duree_jours": 7,
+      "multiplicateur": 1.3,
+      "description": "Rentrée — campagnes promo"
+    },
+    {
+      "nom": "Fête nationale tunisienne",
+      "type": "fixe_gregorien",
+      "annee": 2027,
+      "date_debut": "2027-03-20",
+      "date_fin": "2027-03-21",
+      "duree_jours": 2,
+      "multiplicateur": 1.4,
+      "description": "Fête de l'indépendance"
+    },
+    {
+      "nom": "Réveillon / Nouvel An",
+      "type": "fixe_gregorien",
+      "annee": 2028,
+      "date_debut": "2028-12-24",
+      "date_fin": "2029-01-02",
+      "duree_jours": 10,
+      "multiplicateur": 1.5,
+      "description": "Fêtes de fin d'année"
+    },
+    {
+      "nom": "Rentrée scolaire",
+      "type": "fixe_gregorien",
+      "annee": 2028,
+      "date_debut": "2028-09-01",
+      "date_fin": "2028-09-07",
+      "duree_jours": 7,
+      "multiplicateur": 1.3,
+      "description": "Rentrée — campagnes promo"
+    },
+    {
+      "nom": "Fête nationale tunisienne",
+      "type": "fixe_gregorien",
+      "annee": 2028,
+      "date_debut": "2028-03-20",
+      "date_fin": "2028-03-21",
+      "duree_jours": 2,
+      "multiplicateur": 1.4,
+      "description": "Fête de l'indépendance"
     }
   ],
   "pics_recurrents": [
     {
       "semaine_iso": 1,
       "annees_detectees": [
-        2024,
-        2024,
-        2024,
         2023,
-        2024
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
       ],
-      "multiplicateur": 3.75,
-      "fiabilite": 5
+      "multiplicateur": 3.53,
+      "fiabilite": 8
     },
     {
       "semaine_iso": 2,
       "annees_detectees": [
         2023,
-        2024
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
       ],
-      "multiplicateur": 0.85,
-      "fiabilite": 2
+      "multiplicateur": 2.54,
+      "fiabilite": 8
+    },
+    {
+      "semaine_iso": 3,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
+      ],
+      "multiplicateur": 2.61,
+      "fiabilite": 8
+    },
+    {
+      "semaine_iso": 4,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
+      ],
+      "multiplicateur": 2.5,
+      "fiabilite": 8
+    },
+    {
+      "semaine_iso": 5,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
+      ],
+      "multiplicateur": 2.47,
+      "fiabilite": 8
+    },
+    {
+      "semaine_iso": 6,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
+      ],
+      "multiplicateur": 2.66,
+      "fiabilite": 8
     },
     {
       "semaine_iso": 7,
       "annees_detectees": [
         2023,
-        2024
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
       ],
-      "multiplicateur": 0.97,
-      "fiabilite": 2
+      "multiplicateur": 2.4,
+      "fiabilite": 8
     },
     {
       "semaine_iso": 8,
       "annees_detectees": [
         2023,
-        2024
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
       ],
-      "multiplicateur": 0.86,
-      "fiabilite": 2
+      "multiplicateur": 2.56,
+      "fiabilite": 8
+    },
+    {
+      "semaine_iso": 9,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
+      ],
+      "multiplicateur": 2.56,
+      "fiabilite": 8
+    },
+    {
+      "semaine_iso": 10,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
+      ],
+      "multiplicateur": 2.79,
+      "fiabilite": 8
+    },
+    {
+      "semaine_iso": 11,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
+      ],
+      "multiplicateur": 4.42,
+      "fiabilite": 8
+    },
+    {
+      "semaine_iso": 12,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
+      ],
+      "multiplicateur": 4.5,
+      "fiabilite": 8
     },
     {
       "semaine_iso": 13,
       "annees_detectees": [
+        2023,
+        2023,
         2024,
         2024,
-        2024
+        2025,
+        2025,
+        2026,
+        2026
       ],
-      "multiplicateur": 3.24,
-      "fiabilite": 3
+      "multiplicateur": 4.3,
+      "fiabilite": 8
     },
     {
       "semaine_iso": 14,
       "annees_detectees": [
         2023,
-        2024,
-        2024,
         2023,
-        2024
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
       ],
-      "multiplicateur": 2.0,
-      "fiabilite": 5
+      "multiplicateur": 5.03,
+      "fiabilite": 8
     },
     {
       "semaine_iso": 15,
       "annees_detectees": [
         2023,
+        2023,
         2024,
-        2024
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
       ],
-      "multiplicateur": 1.87,
-      "fiabilite": 3
+      "multiplicateur": 5.02,
+      "fiabilite": 8
     },
     {
       "semaine_iso": 16,
       "annees_detectees": [
+        2023,
+        2023,
         2024,
         2024,
-        2024
+        2025,
+        2025,
+        2026,
+        2026
       ],
-      "multiplicateur": 1.66,
-      "fiabilite": 3
+      "multiplicateur": 5.24,
+      "fiabilite": 8
     },
     {
       "semaine_iso": 17,
       "annees_detectees": [
         2023,
-        2024,
-        2024,
         2023,
-        2024
+        2024,
+        2024,
+        2025,
+        2025,
+        2026,
+        2026
       ],
-      "multiplicateur": 2.38,
-      "fiabilite": 5
+      "multiplicateur": 3.35,
+      "fiabilite": 8
     },
     {
       "semaine_iso": 18,
       "annees_detectees": [
         2023,
-        2024
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 0.92,
-      "fiabilite": 2
+      "multiplicateur": 3.03,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 19,
       "annees_detectees": [
+        2023,
+        2023,
         2024,
-        2024
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 1.28,
-      "fiabilite": 2
+      "multiplicateur": 2.5,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 20,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.58,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 21,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.55,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 22,
       "annees_detectees": [
         2023,
-        2023
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 3.12,
-      "fiabilite": 2
+      "multiplicateur": 2.64,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 23,
@@ -342,915 +542,398 @@
         2023,
         2023,
         2024,
-        2023,
-        2024
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 2.92,
-      "fiabilite": 5
+      "multiplicateur": 2.45,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 24,
       "annees_detectees": [
         2023,
         2023,
-        2023,
-        2024
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 2.58,
-      "fiabilite": 4
+      "multiplicateur": 3.13,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 25,
       "annees_detectees": [
         2023,
-        2024,
         2023,
         2024,
-        2023,
         2024,
-        2023,
-        2024
+        2025,
+        2025
       ],
-      "multiplicateur": 3.18,
-      "fiabilite": 8
+      "multiplicateur": 3.36,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 26,
       "annees_detectees": [
         2023,
-        2024,
         2023,
         2024,
-        2023,
-        2023,
-        2024
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 3.31,
-      "fiabilite": 7
+      "multiplicateur": 2.46,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 27,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.53,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 28,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.65,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 29,
       "annees_detectees": [
         2023,
-        2024
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 1.13,
-      "fiabilite": 2
+      "multiplicateur": 2.45,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 30,
       "annees_detectees": [
+        2023,
+        2023,
         2024,
-        2023
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 1.33,
-      "fiabilite": 2
+      "multiplicateur": 2.4,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 31,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.5,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 32,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.5,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 33,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.48,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 34,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.7,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 35,
       "annees_detectees": [
         2023,
         2023,
-        2023,
-        2024
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 2.16,
-      "fiabilite": 4
+      "multiplicateur": 2.61,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 36,
       "annees_detectees": [
         2023,
         2023,
-        2023,
-        2024
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 2.09,
-      "fiabilite": 4
+      "multiplicateur": 3.52,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 37,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.7,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 38,
       "annees_detectees": [
         2023,
-        2023
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 1.06,
-      "fiabilite": 2
+      "multiplicateur": 2.33,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 39,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.47,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 40,
       "annees_detectees": [
+        2023,
+        2023,
         2024,
         2024,
-        2024
+        2025,
+        2025
       ],
-      "multiplicateur": 1.07,
-      "fiabilite": 3
+      "multiplicateur": 2.47,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 41,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.44,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 42,
       "annees_detectees": [
         2023,
-        2024
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 0.96,
-      "fiabilite": 2
+      "multiplicateur": 2.32,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 43,
       "annees_detectees": [
         2023,
-        2024
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 1.13,
-      "fiabilite": 2
+      "multiplicateur": 2.52,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 44,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.34,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 45,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.49,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 46,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.44,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 47,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.18,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 48,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.53,
+      "fiabilite": 6
+    },
+    {
+      "semaine_iso": 49,
+      "annees_detectees": [
+        2023,
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
+      ],
+      "multiplicateur": 2.43,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 50,
       "annees_detectees": [
-        2024,
         2023,
-        2024
+        2023,
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 1.18,
-      "fiabilite": 3
+      "multiplicateur": 2.35,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 51,
       "annees_detectees": [
         2023,
         2023,
-        2023
+        2024,
+        2024,
+        2025,
+        2025
       ],
-      "multiplicateur": 2.58,
-      "fiabilite": 3
+      "multiplicateur": 2.52,
+      "fiabilite": 6
     },
     {
       "semaine_iso": 52,
       "annees_detectees": [
-        2024,
+        2023,
         2023,
         2024,
-        2023,
         2024,
-        2023,
-        2024
+        2025,
+        2025
       ],
-      "multiplicateur": 2.44,
-      "fiabilite": 7
+      "multiplicateur": 4.76,
+      "fiabilite": 6
     }
   ],
-  "anniversaires": [
-    {
-      "groupe_id": 1,
-      "mois": 1,
-      "jour": 3,
-      "label_detecte": "03/01",
-      "nom_evenement": "Noel",
-      "annees": [
-        2023,
-        2025
-      ],
-      "contacts_moyen": 108,
-      "multiplicateur": 1.21,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 1,
-      "mois": 1,
-      "jour": 4,
-      "label_detecte": "04/01",
-      "nom_evenement": "Noel",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 197,
-      "multiplicateur": 2.19,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 1,
-      "mois": 2,
-      "jour": 23,
-      "label_detecte": "23/02",
-      "nom_evenement": "Événement récurrent 23 Fév",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 128,
-      "multiplicateur": 1.42,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 1,
-      "mois": 4,
-      "jour": 10,
-      "label_detecte": "10/04",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 158,
-      "multiplicateur": 1.75,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 1,
-      "mois": 4,
-      "jour": 24,
-      "label_detecte": "24/04",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 182,
-      "multiplicateur": 2.02,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 1,
-      "mois": 6,
-      "jour": 21,
-      "label_detecte": "21/06",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 663,
-      "multiplicateur": 7.37,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 1,
-      "mois": 6,
-      "jour": 26,
-      "label_detecte": "26/06",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 174,
-      "multiplicateur": 1.94,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 1,
-      "mois": 6,
-      "jour": 28,
-      "label_detecte": "28/06",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 284,
-      "multiplicateur": 3.16,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 1,
-      "mois": 9,
-      "jour": 4,
-      "label_detecte": "04/09",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 216,
-      "multiplicateur": 2.4,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 1,
-      "mois": 10,
-      "jour": 31,
-      "label_detecte": "31/10",
-      "nom_evenement": "Événement récurrent 31 Oct",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 109,
-      "multiplicateur": 1.21,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 1,
-      "jour": 1,
-      "label_detecte": "01/01",
-      "nom_evenement": "Noel",
-      "annees": [
-        2024,
-        2025
-      ],
-      "contacts_moyen": 234,
-      "multiplicateur": 2.61,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 1,
-      "jour": 3,
-      "label_detecte": "03/01",
-      "nom_evenement": "Noel",
-      "annees": [
-        2023,
-        2024,
-        2025
-      ],
-      "contacts_moyen": 229,
-      "multiplicateur": 2.54,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 1,
-      "jour": 5,
-      "label_detecte": "05/01",
-      "nom_evenement": "Noel",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 156,
-      "multiplicateur": 1.73,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 1,
-      "jour": 24,
-      "label_detecte": "24/01",
-      "nom_evenement": "Événement récurrent 24 Jan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 122,
-      "multiplicateur": 1.35,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 1,
-      "jour": 31,
-      "label_detecte": "31/01",
-      "nom_evenement": "Événement récurrent 31 Jan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 116,
-      "multiplicateur": 1.29,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 2,
-      "jour": 14,
-      "label_detecte": "14/02",
-      "nom_evenement": "Événement récurrent 14 Fév",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 118,
-      "multiplicateur": 1.32,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 2,
-      "jour": 15,
-      "label_detecte": "15/02",
-      "nom_evenement": "Événement récurrent 15 Fév",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 208,
-      "multiplicateur": 2.31,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 2,
-      "jour": 20,
-      "label_detecte": "20/02",
-      "nom_evenement": "Événement récurrent 20 Fév",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 149,
-      "multiplicateur": 1.66,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 2,
-      "jour": 21,
-      "label_detecte": "21/02",
-      "nom_evenement": "Événement récurrent 21 Fév",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 170,
-      "multiplicateur": 1.89,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 3,
-      "jour": 7,
-      "label_detecte": "07/03",
-      "nom_evenement": "Événement récurrent 7 Mar",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 136,
-      "multiplicateur": 1.52,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 3,
-      "jour": 27,
-      "label_detecte": "27/03",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 138,
-      "multiplicateur": 1.53,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 4,
-      "jour": 3,
-      "label_detecte": "03/04",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 288,
-      "multiplicateur": 3.2,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 4,
-      "jour": 10,
-      "label_detecte": "10/04",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 387,
-      "multiplicateur": 4.3,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 4,
-      "jour": 19,
-      "label_detecte": "19/04",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 150,
-      "multiplicateur": 1.67,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 6,
-      "jour": 12,
-      "label_detecte": "12/06",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 278,
-      "multiplicateur": 3.09,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 6,
-      "jour": 28,
-      "label_detecte": "28/06",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 534,
-      "multiplicateur": 5.94,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 7,
-      "jour": 4,
-      "label_detecte": "04/07",
-      "nom_evenement": "Événement récurrent 4 Juil",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 120,
-      "multiplicateur": 1.33,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 8,
-      "jour": 9,
-      "label_detecte": "09/08",
-      "nom_evenement": "Événement récurrent 9 Aoû",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 197,
-      "multiplicateur": 2.19,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 8,
-      "jour": 16,
-      "label_detecte": "16/08",
-      "nom_evenement": "Événement récurrent 16 Aoû",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 162,
-      "multiplicateur": 1.81,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 8,
-      "jour": 22,
-      "label_detecte": "22/08",
-      "nom_evenement": "Événement récurrent 22 Aoû",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 110,
-      "multiplicateur": 1.22,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 8,
-      "jour": 23,
-      "label_detecte": "23/08",
-      "nom_evenement": "Événement récurrent 23 Aoû",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 108,
-      "multiplicateur": 1.21,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 8,
-      "jour": 29,
-      "label_detecte": "29/08",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 251,
-      "multiplicateur": 2.79,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 9,
-      "jour": 4,
-      "label_detecte": "04/09",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 185,
-      "multiplicateur": 2.06,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 9,
-      "jour": 5,
-      "label_detecte": "05/09",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 291,
-      "multiplicateur": 3.23,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 10,
-      "jour": 31,
-      "label_detecte": "31/10",
-      "nom_evenement": "Événement récurrent 31 Oct",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 144,
-      "multiplicateur": 1.61,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 11,
-      "jour": 6,
-      "label_detecte": "06/11",
-      "nom_evenement": "Événement récurrent 6 Nov",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 141,
-      "multiplicateur": 1.57,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 11,
-      "jour": 14,
-      "label_detecte": "14/11",
-      "nom_evenement": "Événement récurrent 14 Nov",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 126,
-      "multiplicateur": 1.4,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 12,
-      "jour": 12,
-      "label_detecte": "12/12",
-      "nom_evenement": "Événement récurrent 12 Déc",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 254,
-      "multiplicateur": 2.82,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 12,
-      "jour": 19,
-      "label_detecte": "19/12",
-      "nom_evenement": "Noel",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 136,
-      "multiplicateur": 1.51,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 4,
-      "mois": 12,
-      "jour": 20,
-      "label_detecte": "20/12",
-      "nom_evenement": "Noel",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 248,
-      "multiplicateur": 2.75,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 1,
-      "jour": 12,
-      "label_detecte": "12/01",
-      "nom_evenement": "Événement récurrent 12 Jan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 121,
-      "multiplicateur": 1.34,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 4,
-      "jour": 3,
-      "label_detecte": "03/04",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 134,
-      "multiplicateur": 1.48,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 6,
-      "jour": 6,
-      "label_detecte": "06/06",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 122,
-      "multiplicateur": 1.35,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 6,
-      "jour": 7,
-      "label_detecte": "07/06",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 256,
-      "multiplicateur": 2.84,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 6,
-      "jour": 14,
-      "label_detecte": "14/06",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 114,
-      "multiplicateur": 1.26,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 6,
-      "jour": 21,
-      "label_detecte": "21/06",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 188,
-      "multiplicateur": 2.09,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 6,
-      "jour": 28,
-      "label_detecte": "28/06",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 292,
-      "multiplicateur": 3.24,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 8,
-      "jour": 30,
-      "label_detecte": "30/08",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 296,
-      "multiplicateur": 3.29,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 10,
-      "jour": 31,
-      "label_detecte": "31/10",
-      "nom_evenement": "Événement récurrent 31 Oct",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 132,
-      "multiplicateur": 1.47,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 2,
-      "mois": 12,
-      "jour": 26,
-      "label_detecte": "26/12",
-      "nom_evenement": "Noel",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 132,
-      "multiplicateur": 1.47,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 3,
-      "mois": 4,
-      "jour": 26,
-      "label_detecte": "26/04",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 118,
-      "multiplicateur": 1.32,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 3,
-      "mois": 6,
-      "jour": 20,
-      "label_detecte": "20/06",
-      "nom_evenement": "Ramadan",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 146,
-      "multiplicateur": 1.63,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    },
-    {
-      "groupe_id": 3,
-      "mois": 9,
-      "jour": 6,
-      "label_detecte": "06/09",
-      "nom_evenement": "Eid",
-      "annees": [
-        2023,
-        2024
-      ],
-      "contacts_moyen": 120,
-      "multiplicateur": 1.33,
-      "description": "Anniversaire/événement récurrent détecté depuis libellés campagnes"
-    }
-  ],
+  "anniversaires": [],
   "custom": [],
   "meta": {
-    "nb_islamiques": 9,
-    "nb_fixes": 12,
-    "nb_pics_recurrents": 27,
-    "nb_anniversaires": 53,
+    "nb_islamiques": 3,
+    "nb_fixes": 18,
+    "nb_pics_recurrents": 52,
+    "nb_anniversaires": 0,
     "nb_custom": 0
   }
 }

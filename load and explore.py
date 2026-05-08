@@ -22,9 +22,11 @@ import numpy  as np
 from datetime import datetime
 
 # ── Chemins ──────────────────────────────────────────────────────
+# Les chemins peuvent être surchargés par variables d'environnement pour
+# permettre une validation sur base holdout (cf. validate_holdout.py).
 BASE   = os.path.dirname(os.path.abspath(__file__))
-DATA   = os.path.join(BASE, "data")
-OUT    = os.path.join(BASE, "output")
+DATA   = os.environ.get("BUDGET_DATA", os.path.join(BASE, "data"))
+OUT    = os.environ.get("BUDGET_OUT",  os.path.join(BASE, "output"))
 os.makedirs(OUT, exist_ok=True)
 
 # ── Valeurs de référence (status_id) ─────────────────────────────
@@ -68,9 +70,18 @@ df_groupes  = pd.DataFrame(load_json("groupes"))
 df_camps    = pd.DataFrame(load_json("campagnes"))
 df_budget   = pd.DataFrame(load_json("budget_history"))
 
-info(f"groupes.json         :  {len(df_groupes):>4} lignes")
-info(f"campagnes.json       :  {len(df_camps):>4} lignes")
-info(f"budget_history.json  :  {len(df_budget):>4} lignes")
+# P2 : campagnes.json est conforme au modèle Java → pas de groupe_id direct,
+#      mais campaign_type_permission_id. On JOIN avec la table CTP pour
+#      dénormaliser et obtenir groupe_id, qu'utilise le reste du pipeline.
+df_ctp = pd.DataFrame(load_json("campaign_type_permission"))[
+    ["id", "groupe_id", "campaign_type"]
+].rename(columns={"id": "campaign_type_permission_id"})
+df_camps = df_camps.merge(df_ctp, on="campaign_type_permission_id", how="left")
+
+info(f"groupes.json                     :  {len(df_groupes):>4} lignes")
+info(f"campagnes.json                   :  {len(df_camps):>4} lignes")
+info(f"budget_history.json              :  {len(df_budget):>4} lignes")
+info(f"campaign_type_permission.json    :  {len(df_ctp):>4} lignes (JOIN → groupe_id)")
 
 # ════════════════════════════════════════════════════════════════
 # ÉTAPE 2  —  NETTOYAGE  :  GROUPES
@@ -296,5 +307,5 @@ ok("cleaning_report.txt  →  rapport de nettoyage complet")
 
 log()
 log("══════════════════════════════════════════════════════════════════")
-log("  NETTOYAGE TERMINÉ  —  lancer ensuite : python 02_feature_engineering.py")
+log("  NETTOYAGE TERMINÉ  —  lancer ensuite : python feature_engineering.py")
 log("══════════════════════════════════════════════════════════════════")
