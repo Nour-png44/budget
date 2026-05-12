@@ -291,12 +291,17 @@ def predire(groupe_id: int, horizon: int, verbose: bool = True) -> dict:
     g            = lignes.iloc[0]
     nom_groupe   = str(g["name"])
     quota_total  = int(g["quota"])
-    quota_verrou = int(g.get("quotaLoked", 0))
-    # P4 : quotaFree peut être incohérent en base → on recalcule toujours
-    quota_libre  = quota_total - quota_verrou
 
     # ── Vecteur d'entrée du modèle ────────────────────────────
     X, dernière_ligne = obtenir_vecteur_features(df_features, feature_cols, groupe_id)
+
+    # P4-bis : on prend le quota libre RÉEL calculé par feature_engineering
+    # (cumsum + plancher à 0 sur l'historique budget_history) au lieu de la
+    # valeur statique 2023 stockée dans clean_groupes.json. Ça aligne predict.py
+    # avec predict_all_to_mysql.py et évite la divergence terminal vs HTML.
+    quota_libre  = int(round(float(dernière_ligne.get("budget_quota_libre",
+                                    quota_total - g.get("quotaLoked", 0)))))
+    quota_verrou = max(0, quota_total - quota_libre)
 
     # ── Prédiction ────────────────────────────────────────────
     modele = modeles[clé_horizon]
@@ -335,8 +340,9 @@ def predire(groupe_id: int, horizon: int, verbose: bool = True) -> dict:
         "quota_libre"               : quota_libre,
 
         # Résultat de la prédiction
-        "consommation_prevue_credits": conso_prevue,
-        "budget_restant_predit"      : budget_restant,
+        "consommation_prevue_credits"   : conso_prevue,
+        "consommation_prudente_credits" : conso_prudente,    # mean + 0.84·std
+        "budget_restant_predit"         : budget_restant,
 
         # Sortie métier principale
         "niveau_risque"              : niveau_risque,
